@@ -7,7 +7,8 @@ FAHRPLAN
 [x] Schrift Inter mitliefern (Dateien in fonts/)
 [ ] Musikseite mit Bandcamp-Einbettung
 [ ] Web-Adressen von StageMate und SetlistCreator eintragen
-[ ] Online-Adresse festlegen (kostenlose Subdomain, z. B. GitHub Pages)
+[x] Online-Adresse festlegen: https://housi666.github.io/MainPage/ (Repo housi666/MainPage)
+[ ] GitHub Pages einschalten (Settings > Pages, main, /root)
 [ ] Icons (SM, SC, SH, RM, HOS) einbinden
 [ ] Installierbare Webapp (PWA)
 [ ] Android-APK (Freigabe nötig)
@@ -28,6 +29,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-11-29: Repo housi666/MainPage angelegt, Name MainPage bleibt (Klein)
 - 2026-11-29: F6 Hintergrund bunt statt einfarbig, Entscheid Housi (Mittel)
 - 2026-11-29: F6 Nebentext und Rahmen im Dunkelmodus nach E13 (Klein)
 - 2026-11-29: Schrift Inter 4.1 mitgeliefert (Klein)
