@@ -1,5 +1,7 @@
-# Housi · V0.1.5.3 · Build 25 · 2026-11-29
+# Housi · V0.1.5.4 · Build 26 · 2026-11-29
 # Versionsarchive bleiben lokal (E15)
 *.zip
 Thumbs.db
 desktop.ini
+# Quelldatei des Mx3-Logos bleibt lokal (gross, mit eingebettetem Bild)
+bilder/logos/mx3-quelle.svg
