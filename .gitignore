@@ -1,0 +1,5 @@
+# Housi · V0.1.2.0 · Build 5 · 2026-11-29
+# Versionsarchive bleiben lokal (E15)
+*.zip
+Thumbs.db
+desktop.ini

@@ -1,0 +1,215 @@
+/* Housi · V0.1.2.0 · Build 5 · 2026-11-29 */
+/* Schrift Inter 4.1 (SIL Open Font License, siehe fonts/Inter-LICENSE.txt) */
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hypik";
+  src: url("fonts/Hypik-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  --bg: #fafafb;
+  --card: #ffffff;
+  --text: #1b1c22;
+  --muted: #6b6e7b;
+  --line: #e4e4ea;
+  --accent: #6b6e7b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15161c;
+    --card: #1d1f27;
+    --text: #e8e9ee;
+    /* E13: Nebentext und Rahmen in beiden Modi gleich */
+    --muted: #6b6e7b;
+    --line: #e4e4ea;
+  }
+}
+/* Eigene Akzentfarben, die je Modus wechseln */
+.c-lyricster { --accent: #a8831f; }
+@media (prefers-color-scheme: dark) {
+  .c-lyricster { --accent: #d4af37; }
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; color: var(--text); }
+html { background: var(--bg); }
+/* Bunter Hintergrund: weiche Farbflecken aus den Akzentfarben der Apps */
+body {
+  --glow: .38;
+  background:
+    radial-gradient(ellipse 60% 50% at 8% 10%, color-mix(in srgb, #e8a33d calc(var(--glow) * 100%), transparent), transparent 70%),
+    radial-gradient(ellipse 55% 45% at 92% 18%, color-mix(in srgb, #4dd4ff calc(var(--glow) * 100%), transparent), transparent 70%),
+    radial-gradient(ellipse 60% 55% at 85% 85%, color-mix(in srgb, #d01fd0 calc(var(--glow) * 80%), transparent), transparent 70%),
+    radial-gradient(ellipse 55% 50% at 15% 90%, color-mix(in srgb, #2a6bff calc(var(--glow) * 90%), transparent), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 50% 50%, color-mix(in srgb, #ffd23a calc(var(--glow) * 60%), transparent), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+@media (prefers-color-scheme: dark) {
+  body { --glow: .30; }
+}
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-weight: 400;
+  line-height: 1.55;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+a { color: inherit; }
+.wrap { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+/* Logo-Schrift (P58): Hypik enthält nur Buchstaben */
+.logo { font-family: "Hypik", Inter, system-ui, sans-serif; font-weight: 400; letter-spacing: .02em; }
+
+/* Kopfzeile */
+.top { border-bottom: 1px solid var(--line); background: var(--card); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+.brand { font-size: 24px; text-decoration: none; }
+.top nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
+.top nav a:hover { color: var(--text); }
+
+main { flex: 1; padding: 40px 0 24px; }
+h1 { font-size: 34px; font-weight: 700; margin: 0 0 10px; }
+h1.logo { font-size: 56px; line-height: 1.1; }
+h2 { font-size: 20px; font-weight: 600; margin: 36px 0 14px; }
+h3 { font-size: 18px; font-weight: 600; margin: 8px 0 6px; }
+p { margin: 0 0 12px; }
+.lead { font-size: 17px; color: var(--muted); max-width: 640px; }
+
+/* Karten */
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 18px;
+  text-decoration: none;
+}
+.card:hover { border-color: var(--accent); }
+.card p { color: var(--muted); font-size: 15px; margin-bottom: 10px; }
+.card > * { transition: transform .08s; }
+
+/* Klick-Rückmeldung (P21): beim Loslassen, gesetzt von js/shine.js */
+.card.hit { border-color: var(--accent); }
+.card.hit > * { transform: translateY(1px); }
+.card.hit h3 { color: var(--accent); }
+
+/* Etiketten */
+.tag, .status {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  margin-right: 6px;
+}
+.app .tag { margin-bottom: 8px; }
+
+/* Screenshot-Platz */
+.shot {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 10;
+  background: var(--card);
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 24px 0;
+}
+.shot span { grid-area: 1 / 1; color: var(--muted); font-size: 14px; }
+.shot img { grid-area: 1 / 1; width: 100%; height: 100%; object-fit: contain; }
+
+/* Glänzender Display-Knopf (P20, P28): dunkle Glasfläche, Farbe je Aufgabe über --accent */
+.btn {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  padding: 11px 18px;
+  border: 2px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  border-radius: 10px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, 0) 45%),
+    linear-gradient(180deg, color-mix(in srgb, var(--accent) 22%, #14151b), #0d0e12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 1px 2px rgba(0, 0, 0, .25);
+  color: #e8e9ee;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+.btn > span { position: relative; display: inline-block; z-index: 1; }
+/* Lichtstreifen: langsam und geneigt; js/shine.js hält alle Flächen im gleichen Takt */
+.btn.shiny::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: -40%;
+  width: 30%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .22), transparent);
+  transform: skewX(-25deg);
+  animation: shine 7s linear infinite;
+  animation-delay: var(--shine-delay, 0s);
+  pointer-events: none;
+}
+.btn.hit { border-color: var(--accent); color: var(--accent); }
+.btn.hit > span { transform: translateY(1px); }
+.btn.off {
+  background: var(--line);
+  border-color: var(--line);
+  box-shadow: none;
+  color: var(--muted);
+  pointer-events: none;
+}
+.btn.off::after { display: none; }
+@keyframes shine {
+  0% { left: -40%; }
+  60%, 100% { left: 120%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn.shiny::after { display: none; }
+}
+
+.back { font-size: 14px; color: var(--muted); text-decoration: none; }
+.back:hover { color: var(--text); }
+.app ul { padding-left: 20px; color: var(--muted); }
+.app li { margin-bottom: 6px; }
+.note { font-size: 14px; color: var(--muted); }
+
+/* Fuss */
+.foot { border-top: 1px solid var(--line); background: var(--card); padding: 20px 20px 28px; color: var(--muted); font-size: 14px; }
+.foot p { margin-bottom: 6px; }
+.foot a { color: var(--text); }
+.foot .small { font-size: 12.5px; }

@@ -1,0 +1,27 @@
+Housi – Changelog · V0.1.2.0 · Build 5 · 2026-11-29
+Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.2.0 · Build 5 · 29.11.2026 --:--
+- Bunter Hintergrund: weiche Farbflecken aus den Akzentfarben der Apps, hell und dunkel
+- Fusszeile mit eigener Fläche, damit sie auf dem bunten Hintergrund lesbar bleibt
+
+V0.1.1.2 · Build 4 · 29.11.2026 --:--
+- Dunkelmodus: Nebentext #6b6e7b und Rahmen #e4e4ea wie im Hellmodus (E13, F6)
+
+V0.1.1.1 · Build 3 · 29.11.2026 --:--
+- Schrift Inter 4.1 mitgeliefert (Regular, Medium, SemiBold, Bold) mit Lizenz in fonts/ (E12)
+
+V0.1.1.0 · Build 2 · 29.11.2026 --:--
+- Logo-Schrift Hypik für den Schriftzug «Housi», mit Quellenhinweis im Fuss (P58, P59)
+- Fusszeile mit Version: Housi · Version · Made by Housi · Coded with Claude (P15)
+- Knöpfe als glänzende Display-Knöpfe mit dunkler Glasfläche, Lichtstreifen im gleichen Takt (P20, P28)
+- Klick-Rückmeldung beim Loslassen für Knöpfe und Karten (P21)
+- Lyricster: Beschreibung und Akzentfarbe Gold statt Platzhalter (X24)
+- StageMate und SetlistCreator: Knopf «Adresse folgt» statt Link ins Leere
+- Erste Zeile von Changelog und RoadMap mit Version und Datum JJJJ-MM-TT (P9)
+
+V0.1.0.0 · Build 1 · 29.11.2026 20:30
+** PHASE 0 **
+- Grundgerüst der Housi-Seite: Startseite mit Übersicht aller Apps
+- Seiten für Shuttered, RoutedMidi, StageMate, SetlistCreator, ScreenSaver, DrumEditor und Lyricster (Platzhalter)
+- Screenshot-Plätze vorbereitet, Bilder folgen
