@@ -1,0 +1,27 @@
+<!-- Housi · V0.1.2.0 · Build 5 · 2026-11-29 -->
+# Housi
+
+Die Webseite von Housi: Musik und eigene Tools aus der Schweiz. Die Startseite zeigt alle Apps und Plugins, jede App hat eine eigene Seite mit Beschreibung und Download.
+
+Made by Housi · Coded with Claude
+
+## Aufbau
+
+- `index.html`: Startseite mit der Übersicht aller Apps
+- `apps/`: eine Seite pro App
+- `style.css`: Gestaltung, Hell- und Dunkelmodus
+- `js/shine.js`: Glanz der Knöpfe und Klick-Rückmeldung
+- `fonts/`: Schriften (siehe unten)
+- `screenshots/`: Bilder der Apps, Dateiname wie die Seite (z. B. `stagemate.png`)
+- `Changelog.txt`, `RoadMap.txt`: Versionen und Fahrplan
+
+Die Seite ist rein statisch und braucht keinen Build. Zum Anschauen `index.html` im Browser öffnen.
+
+## Schriften
+
+- Logo-Schrift: Hypik von Matt Cole Wilson, https://mattcolewilson.com/resources (Lizenz: `fonts/Hypik-Readme.txt`)
+- Textschrift: Inter von The Inter Project Authors, https://github.com/rsms/inter (SIL Open Font License 1.1, `fonts/Inter-LICENSE.txt`)
+
+## Support
+
+Instagram und TikTok: housi_666

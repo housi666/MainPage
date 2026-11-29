@@ -1,0 +1,36 @@
+Housi · V0.1.2.0 · Build 5 · 2026-11-29 · Phase 0
+
+FAHRPLAN
+[x] Phase 0: Grundgerüst mit Startseite und App-Seiten
+[x] Abgleich mit dem Regelwerk (Logo-Schrift, Fusszeile, Knöpfe, Lyricster)
+[ ] Screenshots der Apps einfügen (Dateien in screenshots/, Namen wie die Seiten)
+[x] Schrift Inter mitliefern (Dateien in fonts/)
+[ ] Musikseite mit Bandcamp-Einbettung
+[ ] Web-Adressen von StageMate und SetlistCreator eintragen
+[ ] Online-Adresse festlegen (kostenlose Subdomain, z. B. GitHub Pages)
+[ ] Icons (SM, SC, SH, RM, HOS) einbinden
+[ ] Installierbare Webapp (PWA)
+[ ] Android-APK (Freigabe nötig)
+
+EIGENE EINTRÄGE
+- Mittel: Akzentfarben für ScreenSaver und DrumEditor festlegen
+- Optional: Tipps- und Support-Fenster nach Regelwerk ergänzen
+
+OFFEN
+F2 Akzentfarben von ScreenSaver und DrumEditor
+F3 Web-Adressen von StageMate und SetlistCreator
+F4 Ob HOS auf die Seite gehört
+F5 Ob die Musikseite vor oder nach den Apps kommt
+F7 Ob Traffiterium auf die Seite gehört (29.11.2026: noch nicht)
+
+ZUKUNFT
+- Zusammenführung mit Account (gemeinsamer Login, siehe separater Chat)
+- Bezahlfunktion, noch nicht definiert
+
+ERLEDIGT
+- 2026-11-29: F6 Hintergrund bunt statt einfarbig, Entscheid Housi (Mittel)
+- 2026-11-29: F6 Nebentext und Rahmen im Dunkelmodus nach E13 (Klein)
+- 2026-11-29: Schrift Inter 4.1 mitgeliefert (Klein)
+- 2026-11-29: Abgleich mit dem Regelwerk (Mittel)
+- 2026-11-29: F1 Lyricster-Name und Beschreibung festgelegt (Klein)
+- 2026-11-29: Grundgerüst angelegt (Klein)
