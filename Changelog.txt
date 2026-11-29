@@ -1,5 +1,8 @@
-Housi – Changelog · V0.1.4.1 · Build 14 · 2026-11-29
+Housi – Changelog · V0.1.4.2 · Build 15 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.4.2 · Build 15 · 29.11.2026 --:--
+- Kategorie DAW-Plugins: Anzeigebild oben in der Karte (RoutedMidi im Proberaum)
 
 V0.1.4.1 · Build 14 · 29.11.2026 --:--
 - Screenshots für RoutedMidi und Drummed eingefügt

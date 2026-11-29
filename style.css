@@ -1,4 +1,4 @@
-/* Housi · V0.1.4.1 · Build 14 · 2026-11-29 */
+/* Housi · V0.1.4.2 · Build 15 · 2026-11-29 */
 /* Schrift Inter 4.1 (SIL Open Font License, siehe fonts/Inter-LICENSE.txt) */
 @font-face {
   font-family: "Inter";
@@ -317,3 +317,15 @@ h2 { display: inline-block; padding-bottom: 6px; background: var(--rainbow) left
 @media (prefers-reduced-motion: reduce) {
   .card, .card:hover { transition: none; transform: none; }
 }
+
+/* Anzeigebild oben in einer Karte */
+.card-img {
+  display: block;
+  width: calc(100% + 36px);
+  max-width: none;
+  margin: -18px -18px 14px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 1px solid var(--line);
+}
+.card::before { z-index: 1; }
