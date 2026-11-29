@@ -1,5 +1,9 @@
-Housi – Changelog · V0.1.3.3 · Build 10 · 2026-11-29
+Housi – Changelog · V0.1.3.4 · Build 11 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.3.4 · Build 11 · 29.11.2026 --:--
+- Phasen aller Apps aus den GitHub-Repos übernommen: SetlistCreator Alpha, Shuttered Beta, RoutedMidi, ScreenSaver und Lyricster Pre-Alpha
+- Karten zeigen jetzt einheitlich die Phase, App-Seiten eine Zeile «Status»
 
 V0.1.3.3 · Build 10 · 29.11.2026 --:--
 - StageMate: Status Alpha statt «in Entwicklung»
