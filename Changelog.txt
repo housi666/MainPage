@@ -1,5 +1,10 @@
-Housi – Changelog · V0.1.4.8 · Build 21 · 2026-11-29
+Housi – Changelog · V0.1.5.0 · Build 22 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.5.0 · Build 22 · 29.11.2026 --:--
+- Neue Kategorien Musik (Bandcamp) und Socials (Instagram, TikTok)
+- Menüpunkt «Musik» oben führt jetzt zur Kategorie Musik
+- Browser-Icon: «HG»-Zeichen aus dem Housi-Logo (Icons/Housi.svg) im Farbverlauf
 
 V0.1.4.8 · Build 21 · 29.11.2026 --:--
 - Browser-Icon: «H» auf Farbverlauf, als SVG, PNG und Icon für den Handy-Startbildschirm

@@ -1,7 +1,7 @@
-<!-- Housi · Favicon · V0.1.4.8 · Build 21 · 2026-11-29 -->
+<!-- Housi · Favicon (HG aus Icons/Housi.svg) · V0.1.5.0 · Build 22 · 2026-11-29 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="g" x1="-69.5" y1="0" x2="-44.4" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#e8a33d"/>
       <stop offset=".3" stop-color="#ffd23a"/>
       <stop offset=".55" stop-color="#4dd4ff"/>
@@ -9,12 +9,14 @@
       <stop offset="1" stop-color="#d01fd0"/>
     </linearGradient>
     <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/>
       <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="14" fill="#15161c"/>
-  <rect x="3" y="3" width="58" height="58" rx="11" fill="url(#g)"/>
-  <path d="M19 14h9v14h10V14h9l-5 36h-9l2-14h-10l-2 14h-9z" fill="#15161c" transform="skewX(-8) translate(5 0)"/>
-  <rect x="3" y="3" width="58" height="29" rx="11" fill="url(#gloss)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#2c2e38" stroke-width="1.5"/>
+  <svg x="4" y="20" width="56" height="24" viewBox="53.6 1.6 25.4 8.15" preserveAspectRatio="xMidYMid meet">
+    <path transform="translate(123.03306,-59.863074)" fill="url(#g)" d="m -109.4686,61.870574 -3.85232,3.852321 h -0.69849 l 3.85232,-3.852321 h -3.50308 l -7.35539,7.355393 h 3.50307 l 2.45533,-2.455325 h 0.6985 l -2.45533,2.455325 h 3.50307 l 7.3554,-7.355393 z m 5.34458,0 -7.35539,7.355393 h 7.70464 l 7.355395,-7.355393 z m -2.10607,6.307647 h -0.6985 l 5.2599,-5.2599 h 0.6985 z m 15.853791,-6.307647 -6.307647,6.307647 h -0.698497 l 6.307646,-6.307647 h -3.503072 l -7.355391,7.355393 h 7.70464 l 7.355393,-7.355393 z m 7.799904,1.047747 h 4.212153 l 1.047747,-1.047747 h -7.715226 l -4.910651,4.900068 h 4.212154 l -1.407579,1.407579 h -4.20157 l -1.047747,1.047746 h 7.704642 l 2.455326,-2.455325 h 0.01058 l 1.047747,-1.047747 h -4.212154 z m 7.101401,-1.047747 -7.355393,7.355393 h 3.503072 l 7.355393,-7.355393 z m 18.012792,0 -3.852321,3.852321 h -0.698498 l 3.852321,-3.852321 h -3.503072 l -7.355393,7.355393 h 3.503072 l 2.455325,-2.455325 h 0.698498 l -2.455325,2.455325 h 3.503072 l 7.355393,-7.355393 z m 5.34458,0 -7.355393,7.355393 h 7.704642 l 3.852321,-3.852321 h -3.503072 l -0.349249,0.349249 -2.444742,2.455326 h -0.709081 l 5.2599,-5.2599 h 0.698497 l -1.407578,1.407579 h 3.503072 l 1.407579,-1.407579 1.047746,-1.047747 z"/>
+  </svg>
+  <rect width="64" height="32" rx="14" fill="url(#gloss)"/>
 </svg>

@@ -1,4 +1,4 @@
-Housi · V0.1.4.8 · Build 21 · 2026-11-29 · Phase 0
+Housi · V0.1.5.0 · Build 22 · 2026-11-29 · Phase 0
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -31,6 +31,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-11-29: Kategorien Musik und Socials, Browser-Icon aus dem Housi-Logo (Mittel)
 - 2026-11-29: Browser-Icon (Klein)
 - 2026-11-29: Anzeigebild Drummed (Klein)
 - 2026-11-29: Anzeigebild RoutedMidi (Klein)
