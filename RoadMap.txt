@@ -1,4 +1,4 @@
-Housi · V0.1.5.1 · Build 23 · 2026-11-29 · Phase 0
+Housi · V0.1.5.2 · Build 24 · 2026-11-29 · Phase 0
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -7,7 +7,7 @@ FAHRPLAN
 [x] Schrift Inter mitliefern (Dateien in fonts/)
 [ ] Anzeigebild für die Kategorie Andere Software (DAW-Plugins und Band-Apps erledigt)
 [ ] Anzeigebilder für die App-Karten (StageMate, SetlistCreator, RoutedMidi und Drummed erledigt)
-[ ] Musikseite mit Bandcamp-Einbettung
+[x] Musikseite mit allen Plattformen (Bandcamp-Einbettung offen)
 [ ] Web-Adressen von StageMate und SetlistCreator eintragen
 [x] Online-Adresse festlegen: https://housi666.github.io/MainPage/ (Repo housi666/MainPage)
 [x] GitHub Pages eingeschaltet (main, /root), Seite ist online
@@ -31,6 +31,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-11-29: Alle Musik-Plattformen und Socials verlinkt (Mittel)
 - 2026-11-29: Vor- und Zurück-Tasten der Maus geprüft (Klein)
 - 2026-11-29: Kategorien Musik und Socials, Browser-Icon aus dem Housi-Logo (Mittel)
 - 2026-11-29: Browser-Icon (Klein)

@@ -1,5 +1,9 @@
-Housi – Changelog · V0.1.5.1 · Build 23 · 2026-11-29
+Housi – Changelog · V0.1.5.2 · Build 24 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.5.2 · Build 24 · 29.11.2026 --:--
+- Musik: 10 Plattformen (Spotify, Apple Music, YouTube Music, YouTube, Tidal, Deezer, Amazon Music, SoundCloud, Bandcamp, Mx3.ch)
+- Socials: Instagram, TikTok, T.2.B, Linktree, GitHub
 
 V0.1.5.1 · Build 23 · 29.11.2026 --:--
 - Vor- und Zurück-Tasten der Maus geprüft: jede Seite ist eine eigene Adresse, der Browser führt sicher zurück und vor
