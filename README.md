@@ -1,4 +1,4 @@
-<!-- Housi · V0.1.4.4 · Build 17 · 2026-11-29 -->
+<!-- Housi · V0.1.4.5 · Build 18 · 2026-11-29 -->
 # Housi
 
 Die Webseite von Housi: Musik und eigene Tools aus der Schweiz. Die Startseite zeigt alle Apps und Plugins, jede App hat eine eigene Seite mit Beschreibung und Download.
@@ -13,7 +13,7 @@ Made by Housi · Coded with Claude
 - `style.css`: Gestaltung, Hell- und Dunkelmodus
 - `js/shine.js`: Glanz der Knöpfe und Klick-Rückmeldung
 - `fonts/`: Schriften (siehe unten)
-- `bilder/`: Anzeigebilder der Kategorien
+- `bilder/`: Anzeigebilder der Kategorien und App-Karten
 - `screenshots/`: Bilder der Apps, Dateiname wie die Seite (z. B. `stagemate.png`)
 - `Changelog.txt`, `RoadMap.txt`: Versionen und Fahrplan
 
