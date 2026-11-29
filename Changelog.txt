@@ -1,5 +1,10 @@
-Housi – Changelog · V0.1.3.5 · Build 12 · 2026-11-29
+Housi – Changelog · V0.1.4.0 · Build 13 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.4.0 · Build 13 · 29.11.2026 --:--
+- Startseite zeigt drei Kategorien mit kurzer Beschreibung statt aller Apps
+- Neue Kategorieseiten: DAW-Plugins (RoutedMidi, Drummed, Shuttered), Band-Apps (StageMate, SetlistCreator), Andere Software (Lyricster, ScreenSaver)
+- App-Seiten führen zurück zu ihrer Kategorie
 
 V0.1.3.5 · Build 12 · 29.11.2026 --:--
 - fix: Schriftzug «Housi» wurde rechts abgeschnitten
