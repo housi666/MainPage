@@ -8,7 +8,7 @@ FAHRPLAN
 [ ] Musikseite mit Bandcamp-Einbettung
 [ ] Web-Adressen von StageMate und SetlistCreator eintragen
 [x] Online-Adresse festlegen: https://housi666.github.io/MainPage/ (Repo housi666/MainPage)
-[ ] GitHub Pages einschalten (Settings > Pages, main, /root)
+[x] GitHub Pages eingeschaltet (main, /root), Seite ist online
 [ ] Icons (SM, SC, SH, RM, HOS) einbinden
 [ ] Installierbare Webapp (PWA)
 [ ] Android-APK (Freigabe nötig)
