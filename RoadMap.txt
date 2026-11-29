@@ -1,4 +1,4 @@
-Housi · V0.1.5.3 · Build 25 · 2026-11-29 · Phase 0
+Housi · V0.1.5.4 · Build 26 · 2026-11-29 · Phase 0
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -12,7 +12,7 @@ FAHRPLAN
 [x] Online-Adresse festlegen: https://housi666.github.io/MainPage/ (Repo housi666/MainPage)
 [x] GitHub Pages eingeschaltet (main, /root), Seite ist online
 [ ] Icons (SM, SC, SH, RM, HOS) einbinden
-[ ] Echtes Logo für Mx3.ch (zurzeit Schriftzug)
+[x] Echtes Logo für Mx3.ch
 [ ] Installierbare Webapp (PWA)
 [ ] Android-APK (Freigabe nötig)
 
@@ -32,6 +32,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-11-29: Logo Mx3.ch aus Housis SVG (Klein)
 - 2026-11-29: Logos der Musik-Plattformen und Socials (Klein)
 - 2026-11-29: Alle Musik-Plattformen und Socials verlinkt (Mittel)
 - 2026-11-29: Vor- und Zurück-Tasten der Maus geprüft (Klein)

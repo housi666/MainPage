@@ -1,5 +1,8 @@
-Housi – Changelog · V0.1.5.3 · Build 25 · 2026-11-29
+Housi – Changelog · V0.1.5.4 · Build 26 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.5.4 · Build 26 · 29.11.2026 --:--
+- Mx3.ch: echtes Logo (rotes Schild mit «mx3») aus Housis SVG statt Schriftzug
 
 V0.1.5.3 · Build 25 · 29.11.2026 --:--
 - Musik und Socials: Logos aller Plattformen in der Markenfarbe (Simple Icons, CC0), Mx3.ch vorerst als Schriftzug
