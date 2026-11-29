@@ -1,5 +1,8 @@
-Housi – Changelog · V0.1.3.2 · Build 9 · 2026-11-29
+Housi – Changelog · V0.1.3.3 · Build 10 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.3.3 · Build 10 · 29.11.2026 --:--
+- StageMate: Status Alpha statt «in Entwicklung»
 
 V0.1.3.2 · Build 9 · 29.11.2026 --:--
 - StageMate: Screenshot der Übersicht eingefügt, Namen und Bandcode unkenntlich gemacht
