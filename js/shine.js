@@ -1,4 +1,4 @@
-// Housi · V0.1.5.4 · Build 26 · 2026-11-29
+// Housi · V0.1.5.5 · Build 27 · 2026-11-29
 // P20: alle glänzenden Flächen einer Seite im gleichen Takt.
 // P21: Klick-Rückmeldung beim Loslassen, nur linke Maustaste bzw. Finger.
 // Die Seite fängt keine Maustasten ab: Vor und Zurück (Maustasten 4 und 5) bedient der Browser selbst.
