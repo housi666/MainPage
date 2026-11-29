@@ -1,4 +1,4 @@
-// Housi · V0.1.4.0 · Build 13 · 2026-11-29
+// Housi · V0.1.4.1 · Build 14 · 2026-11-29
 // P20: alle glänzenden Flächen einer Seite im gleichen Takt.
 // P21: Klick-Rückmeldung beim Loslassen.
 (function () {
