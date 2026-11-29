@@ -1,6 +1,7 @@
-// Housi · V0.1.5.0 · Build 22 · 2026-11-29
+// Housi · V0.1.5.1 · Build 23 · 2026-11-29
 // P20: alle glänzenden Flächen einer Seite im gleichen Takt.
-// P21: Klick-Rückmeldung beim Loslassen.
+// P21: Klick-Rückmeldung beim Loslassen, nur linke Maustaste bzw. Finger.
+// Die Seite fängt keine Maustasten ab: Vor und Zurück (Maustasten 4 und 5) bedient der Browser selbst.
 (function () {
   var PERIOD = 7000; // ms, gleich wie die CSS-Animation "shine"
   var offset = -((Date.now() % PERIOD) / 1000) + "s";
@@ -9,6 +10,7 @@
   });
 
   document.addEventListener("pointerup", function (e) {
+    if (e.button !== 0) return;
     var el = e.target.closest(".btn, .card");
     if (!el || el.classList.contains("off")) return;
     el.classList.add("hit");

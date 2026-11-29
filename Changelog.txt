@@ -1,5 +1,9 @@
-Housi – Changelog · V0.1.5.0 · Build 22 · 2026-11-29
+Housi – Changelog · V0.1.5.1 · Build 23 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.5.1 · Build 23 · 29.11.2026 --:--
+- Vor- und Zurück-Tasten der Maus geprüft: jede Seite ist eine eigene Adresse, der Browser führt sicher zurück und vor
+- Klick-Rückmeldung reagiert nur noch auf die linke Maustaste, nicht auf Vor und Zurück
 
 V0.1.5.0 · Build 22 · 29.11.2026 --:--
 - Neue Kategorien Musik (Bandcamp) und Socials (Instagram, TikTok)
