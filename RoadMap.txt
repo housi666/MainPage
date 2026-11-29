@@ -1,4 +1,4 @@
-Housi · V0.1.2.0 · Build 5 · 2026-11-29 · Phase 0
+Housi · V0.1.2.1 · Build 6 · 2026-11-29 · Phase 0
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -14,11 +14,11 @@ FAHRPLAN
 [ ] Android-APK (Freigabe nötig)
 
 EIGENE EINTRÄGE
-- Mittel: Akzentfarben für ScreenSaver und DrumEditor festlegen
+- Mittel: Akzentfarben für ScreenSaver und Drummed festlegen
 - Optional: Tipps- und Support-Fenster nach Regelwerk ergänzen
 
 OFFEN
-F2 Akzentfarben von ScreenSaver und DrumEditor
+F2 Akzentfarben von ScreenSaver und Drummed
 F3 Web-Adressen von StageMate und SetlistCreator
 F4 Ob HOS auf die Seite gehört
 F5 Ob die Musikseite vor oder nach den Apps kommt
@@ -29,6 +29,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-11-29: DrumEditor in Drummed umbenannt (Klein)
 - 2026-11-29: Repo housi666/MainPage angelegt, Name MainPage bleibt (Klein)
 - 2026-11-29: F6 Hintergrund bunt statt einfarbig, Entscheid Housi (Mittel)
 - 2026-11-29: F6 Nebentext und Rahmen im Dunkelmodus nach E13 (Klein)
