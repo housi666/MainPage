@@ -1,4 +1,4 @@
-Housi · V0.1.3.3 · Build 10 · 2026-11-29 · Phase 0
+Housi · V0.1.3.4 · Build 11 · 2026-11-29 · Phase 0
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -29,6 +29,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-11-29: Phasen aller Apps eingetragen (Klein)
 - 2026-11-29: StageMate-Status auf Alpha gesetzt (Klein)
 - 2026-11-29: StageMate-Screenshot eingefügt, Namen und Bandcode verpixelt (Klein)
 - 2026-11-29: Drummed-Download verlinkt (Klein)
