@@ -1,5 +1,8 @@
-Housi – Changelog · V0.1.4.7 · Build 20 · 2026-11-29
+Housi – Changelog · V0.1.4.8 · Build 21 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.4.8 · Build 21 · 29.11.2026 --:--
+- Browser-Icon: «H» auf Farbverlauf, als SVG, PNG und Icon für den Handy-Startbildschirm
 
 V0.1.4.7 · Build 20 · 29.11.2026 --:--
 - DAW-Plugins: Anzeigebild für die Drummed-Karte
