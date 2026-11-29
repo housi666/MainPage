@@ -1,5 +1,8 @@
-Housi – Changelog · V0.1.2.0 · Build 5 · 2026-11-29
+Housi – Changelog · V0.1.2.1 · Build 6 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.2.1 · Build 6 · 29.11.2026 --:--
+- DrumEditor heisst auf der Seite jetzt Drummed, Seite neu unter apps/drummed.html
 
 V0.1.2.0 · Build 5 · 29.11.2026 --:--
 - Bunter Hintergrund: weiche Farbflecken aus den Akzentfarben der Apps, hell und dunkel
