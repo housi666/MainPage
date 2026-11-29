@@ -1,5 +1,12 @@
-Housi – Changelog · V0.1.2.1 · Build 6 · 2026-11-29
+Housi – Changelog · V0.1.3.0 · Build 7 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.3.0 · Build 7 · 29.11.2026 --:--
+- Logo «Housi» mit Farbverlauf aus den App-Farben
+- Kopf- und Fusszeile als Glasfläche mit Verlaufslinie, Kopfzeile bleibt beim Scrollen oben
+- Karten mit Glanz, Farbverlauf aus der Akzentfarbe, Leuchten und Anheben beim Darüberfahren
+- Etiketten, Screenshot-Plätze und Knöpfe glänzend mit Verlauf
+- App-Seiten in der Farbe ihrer App
 
 V0.1.2.1 · Build 6 · 29.11.2026 --:--
 - DrumEditor heisst auf der Seite jetzt Drummed, Seite neu unter apps/drummed.html
