@@ -1,4 +1,4 @@
-Housi · V0.1.5.6 · Build 28 · 2026-11-30 · Phase 0
+Housi · V0.1.5.7 · Build 29 · 2026-11-30 · Phase 0
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -6,7 +6,7 @@ FAHRPLAN
 [ ] Screenshots der Apps einfügen (Dateien in screenshots/, Namen wie die Seiten; StageMate, RoutedMidi und Drummed erledigt; offen: SetlistCreator, Shuttered, ScreenSaver, Lyricster)
 [x] Schrift Inter mitliefern (Dateien in fonts/)
 [ ] Anzeigebild für die Kategorie Andere Software (DAW-Plugins und Band-Apps erledigt)
-[ ] Anzeigebilder für die App-Karten (StageMate, SetlistCreator, RoutedMidi und Drummed erledigt)
+[ ] Anzeigebilder für die App-Karten (StageMate, SetlistCreator, RoutedMidi, Drummed und Shuttered erledigt; offen: Lyricster, ScreenSaver)
 [x] Musikseite mit allen Plattformen (Bandcamp-Einbettung offen)
 [ ] Web-Adressen von StageMate und SetlistCreator eintragen
 [x] Online-Adresse festlegen: https://housi666.github.io/MainPage/ (Repo housi666/MainPage)
@@ -31,6 +31,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-11-30: Anzeigebild Shuttered (Klein)
 - 2026-11-30: F5 Musik und Socials oben, Programme darunter (Klein)
 - 2026-11-30: Logos online wieder sichtbar (Klein)
 - 2026-11-29: Logo Mx3.ch aus Housis SVG (Klein)
