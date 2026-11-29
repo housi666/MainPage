@@ -1,5 +1,9 @@
-Housi – Changelog · V0.1.4.4 · Build 17 · 2026-11-29
+Housi – Changelog · V0.1.4.5 · Build 18 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.4.5 · Build 18 · 29.11.2026 --:--
+- Band-Apps: Anzeigebilder in den Karten von StageMate und SetlistCreator
+- StageMate-Bild: Benutzername und Avatar unkenntlich gemacht
 
 V0.1.4.4 · Build 17 · 29.11.2026 --:--
 - Kategorie Band-Apps: Anzeigebild oben in der Karte (SetlistCreator auf dem Handy)
