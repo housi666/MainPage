@@ -1,4 +1,4 @@
-/* Housi · V0.1.4.2 · Build 15 · 2026-11-29 */
+/* Housi · V0.1.4.3 · Build 16 · 2026-11-29 */
 /* Schrift Inter 4.1 (SIL Open Font License, siehe fonts/Inter-LICENSE.txt) */
 @font-face {
   font-family: "Inter";
@@ -229,10 +229,11 @@ p { margin: 0 0 12px; }
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  /* Hypik ragt rechts über den Buchstabenrand hinaus: Platz für den Verlauf */
+  /* Hypik ist schräg und ragt links und rechts über den Buchstabenrand hinaus:
+     Innenabstand gibt dem Verlauf Platz, negativer Aussenabstand hält die Position */
   display: inline-block;
-  padding: 0 .28em 0 .04em;
-  margin-right: -.28em;
+  padding: .04em .3em;
+  margin: -.04em -.3em;
 }
 h1.logo { display: inline-block; filter: drop-shadow(0 2px 10px rgba(208, 31, 208, .18)); }
 

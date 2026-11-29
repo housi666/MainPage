@@ -1,5 +1,8 @@
-Housi – Changelog · V0.1.4.2 · Build 15 · 2026-11-29
+Housi – Changelog · V0.1.4.3 · Build 16 · 2026-11-29
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.1.4.3 · Build 16 · 29.11.2026 --:--
+- fix: Schriftzüge «Housi» und «MainPage» wurden links abgeschnitten
 
 V0.1.4.2 · Build 15 · 29.11.2026 --:--
 - Kategorie DAW-Plugins: Anzeigebild oben in der Karte (RoutedMidi im Proberaum)
