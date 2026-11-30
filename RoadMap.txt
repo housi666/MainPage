@@ -13,10 +13,14 @@ FAHRPLAN
 [x] GitHub Pages eingeschaltet (main, /root), Seite ist online
 [ ] Icons (SM, SC, SH, RM, HOS) einbinden
 [x] Echtes Logo für Mx3.ch
+[ ] Videoplayer für Housis Lyricvideos (YouTube @HousiMusic)
+[ ] Audioplayer für alle Songs von Housi
 [ ] Installierbare Webapp (PWA)
 [ ] Android-APK (Freigabe nötig)
 
 EIGENE EINTRÄGE
+- Wichtig: Videoplayer für meine Lyricvideos
+- Wichtig: Audioplayer für all meine Songs
 - Mittel: Akzentfarben für ScreenSaver und Drummed festlegen
 - Optional: Tipps- und Support-Fenster nach Regelwerk ergänzen
 
