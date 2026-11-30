@@ -1,5 +1,10 @@
-Housi – Changelog · V0.3.0.0 · Build 33 · 2026-11-30
+Housi – Changelog · V0.3.1.0 · Build 34 · 2026-11-30
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.3.1.0 · Build 34 · 30.11.2026 --:--
+- Musikseite: eigener Audioplayer «Anhören» mit Songliste, Abspielen/Pause, vor/zurück, Spulen und Steuerung im Sperrbildschirm am Handy
+- Songs kommen als MP3 in den Ordner musik/ und werden in js/songs.js eingetragen; ohne Songs zeigt der Player «Songs folgen bald»
+- Fehlende Dateien werden in der Liste markiert und beim Abspielen übersprungen
 
 V0.3.0.0 · Build 33 · 30.11.2026 --:--
 ** PRE-ALPHA **

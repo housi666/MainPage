@@ -1,4 +1,4 @@
-Housi · V0.3.0.0 · Build 33 · 2026-11-30 · Pre-Alpha
+Housi · V0.3.1.0 · Build 34 · 2026-11-30 · Pre-Alpha
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -15,7 +15,7 @@ FAHRPLAN
 [ ] Icons (SM, SC, SH, RM, HOS) einbinden
 [x] Echtes Logo für Mx3.ch
 [ ] Videoplayer für Housis Lyricvideos (YouTube @HousiMusic)
-[ ] Audioplayer für alle Songs von Housi
+[ ] Audioplayer für alle Songs von Housi (Player gebaut, MP3s von Housi fehlen noch)
 [ ] Installierbare Webapp (PWA)
 [ ] Android-APK (Freigabe nötig)
 
@@ -35,6 +35,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-11-30: Audioplayer auf der Musikseite, eigene MP3s (Mittel)
 - 2026-11-30: Version 0.3.0.0 (Entscheid Housi)
 - 2026-11-30: Screenshot Shuttered (Klein)
 - 2026-11-30: F3 Web-Adressen StageMate und SetlistCreator verlinkt (Klein)

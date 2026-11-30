@@ -1,0 +1,160 @@
+// Housi · V0.3.1.0 · Build 34 · 2026-11-30
+// Audioplayer der Musikseite: spielt die Songs aus js/songs.js (Dateien im Ordner musik/).
+// Steuerung: Abspielen/Pause, vorheriger/nächster Song, Spulen, Songliste.
+// Am Handy erscheinen Titel und Knöpfe auch im Sperrbildschirm (Media Session).
+(function () {
+  var box = document.querySelector(".player");
+  if (!box) return;
+  var base = box.getAttribute("data-base") || "";
+  var songs = (window.HOUSI_SONGS || []).filter(function (s) { return s && s.titel && s.datei; });
+
+  var audio = box.querySelector("audio");
+  var titleEl = box.querySelector(".pl-title");
+  var subEl = box.querySelector(".pl-sub");
+  var coverEl = box.querySelector(".pl-cover");
+  var seek = box.querySelector(".pl-seek");
+  var timeEl = box.querySelector(".pl-time");
+  var durEl = box.querySelector(".pl-dur");
+  var playBtn = box.querySelector(".pl-play");
+  var prevBtn = box.querySelector(".pl-prev");
+  var nextBtn = box.querySelector(".pl-next");
+  var list = box.querySelector(".pl-list");
+  var current = -1;
+  var skips = 0; // fehlende Dateien hintereinander überspringen, aber nicht endlos
+  var seeking = false;
+  var wantPlay = false;
+
+  function fmt(s) {
+    if (!isFinite(s) || s < 0) return "–:––";
+    s = Math.floor(s);
+    return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  }
+  function sub(s) {
+    return [s.info, s.jahr].filter(Boolean).join(" · ");
+  }
+
+  // Keine Songs: Player bleibt sichtbar, Knöpfe sind aus
+  if (!songs.length) {
+    box.classList.add("empty");
+    titleEl.textContent = "Songs folgen bald";
+    subEl.textContent = "Bis dahin: Housi auf den Plattformen unten anhören.";
+    [playBtn, prevBtn, nextBtn].forEach(function (b) { b.classList.add("off"); b.disabled = true; });
+    seek.disabled = true;
+    return;
+  }
+
+  // Songliste aufbauen
+  songs.forEach(function (s, i) {
+    var li = document.createElement("li");
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "pl-item";
+    var nr = document.createElement("span"); nr.className = "pl-nr"; nr.textContent = i + 1;
+    var name = document.createElement("span"); name.className = "pl-name"; name.textContent = s.titel;
+    var info = document.createElement("span"); info.className = "pl-meta"; info.textContent = sub(s);
+    var len = document.createElement("span"); len.className = "pl-len"; len.textContent = "";
+    name.appendChild(info);
+    btn.append(nr, name, len);
+    btn.addEventListener("click", function () {
+      if (i === current) toggle(); else load(i, true);
+    });
+    li.appendChild(btn);
+    list.appendChild(li);
+    // Dauer vorab lesen (nur Kopfdaten der Datei)
+    var probe = new Audio();
+    probe.preload = "metadata";
+    var known = false;
+    probe.addEventListener("loadedmetadata", function () { known = true; len.textContent = fmt(probe.duration); probe.removeAttribute("src"); probe.load(); });
+    probe.addEventListener("error", function () { if (known) return; len.textContent = "fehlt"; li.classList.add("missing"); });
+    probe.src = base + s.datei;
+  });
+
+  function mark() {
+    list.querySelectorAll("li").forEach(function (li, i) {
+      li.classList.toggle("now", i === current);
+      li.querySelector(".pl-item").setAttribute("aria-current", i === current ? "true" : "false");
+    });
+  }
+
+  function load(i, play) {
+    current = (i + songs.length) % songs.length;
+    var s = songs[current];
+    audio.src = base + s.datei;
+    titleEl.textContent = s.titel;
+    subEl.textContent = sub(s) || "Housi";
+    if (s.cover) { coverEl.style.backgroundImage = "url(\"" + base + s.cover + "\")"; coverEl.classList.add("has"); }
+    else { coverEl.style.backgroundImage = ""; coverEl.classList.remove("has"); }
+    seek.value = 0; setFill(0);
+    timeEl.textContent = "0:00"; durEl.textContent = "–:––";
+    mark();
+    if ("mediaSession" in navigator) {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: s.titel,
+        artist: "Housi",
+        album: s.info || "",
+        artwork: s.cover ? [{ src: new URL(base + s.cover, location.href).href }] : []
+      });
+    }
+    wantPlay = !!play;
+    if (play) audio.play().catch(function () {});
+  }
+
+  function toggle() {
+    if (current < 0) { load(0, true); return; }
+    if (audio.paused) { wantPlay = true; audio.play().catch(function () {}); } else { wantPlay = false; audio.pause(); }
+  }
+  function step(d) {
+    // Zurück: nach 3 Sekunden zuerst an den Anfang des Songs
+    if (d < 0 && audio.currentTime > 3) { audio.currentTime = 0; return; }
+    load((current < 0 ? 0 : current) + d, !audio.paused || current < 0);
+  }
+  function setFill(p) { seek.style.setProperty("--p", (p * 100) + "%"); }
+
+  playBtn.addEventListener("click", toggle);
+  prevBtn.addEventListener("click", function () { step(-1); });
+  nextBtn.addEventListener("click", function () { step(1); });
+
+  audio.addEventListener("play", function () { box.classList.add("playing"); playBtn.setAttribute("aria-label", "Pause"); });
+  audio.addEventListener("pause", function () { box.classList.remove("playing"); playBtn.setAttribute("aria-label", "Abspielen"); });
+  audio.addEventListener("loadedmetadata", function () { durEl.textContent = fmt(audio.duration); });
+  audio.addEventListener("timeupdate", function () {
+    if (seeking || !audio.duration) return;
+    var p = audio.currentTime / audio.duration;
+    seek.value = Math.round(p * 1000); setFill(p);
+    timeEl.textContent = fmt(audio.currentTime);
+  });
+  audio.addEventListener("ended", function () {
+    if (current < songs.length - 1) load(current + 1, true);
+    else { load(0, false); }
+  });
+  audio.addEventListener("playing", function () { skips = 0; });
+  audio.addEventListener("error", function () {
+    if (current < 0) return;
+    subEl.textContent = "Datei nicht gefunden: " + songs[current].datei;
+    box.classList.remove("playing");
+    // Lief gerade Musik, geht es mit dem nächsten Song weiter
+    if (wantPlay && ++skips < songs.length) setTimeout(function () { load(current + 1, true); }, 1200);
+  });
+
+  seek.addEventListener("input", function () {
+    seeking = true;
+    var p = seek.value / 1000; setFill(p);
+    if (audio.duration) timeEl.textContent = fmt(p * audio.duration);
+  });
+  seek.addEventListener("change", function () {
+    if (current < 0) load(0, false);
+    if (audio.duration) audio.currentTime = (seek.value / 1000) * audio.duration;
+    seeking = false;
+  });
+
+  if ("mediaSession" in navigator) {
+    var ms = navigator.mediaSession;
+    ms.setActionHandler("play", function () { audio.play(); });
+    ms.setActionHandler("pause", function () { audio.pause(); });
+    ms.setActionHandler("previoustrack", function () { step(-1); });
+    ms.setActionHandler("nexttrack", function () { step(1); });
+  }
+
+  // Ersten Song anzeigen, aber nicht automatisch abspielen
+  load(0, false);
+})();
