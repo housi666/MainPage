@@ -1,4 +1,4 @@
-<!-- Housi · V0.3.1.2 · Build 36 · 2026-11-30 -->
+<!-- Housi · V0.3.1.3 · Build 37 · 2026-11-30 -->
 # Housi
 
 Die Webseite von Housi: Musik und eigene Tools aus der Schweiz. Die Startseite zeigt alle Apps und Plugins, jede App hat eine eigene Seite mit Beschreibung und Download.
@@ -20,6 +20,7 @@ Made by Housi · Coded with Claude
 - `bilder/logos/`: Logos der Plattformen von Simple Icons (CC0), siehe `QUELLE.txt`
 - `screenshots/`: Bilder der Apps, Dateiname wie die Seite (z. B. `stagemate.png`)
 - `musik/`: MP3-Dateien (und Cover) für den Audioplayer
+- Nach jedem Update in allen Seiten `?v=` bei `style.css` und `js/*.js` auf die neue Version setzen, sonst laden Browser bis zu 10 Minuten die alten Dateien (GitHub Pages Cache)
 - `Changelog.txt`, `RoadMap.txt`: Versionen und Fahrplan
 
 Die Seite ist rein statisch und braucht keinen Build. Zum Anschauen `index.html` im Browser öffnen.
