@@ -1,4 +1,4 @@
-<!-- Housi · V0.3.1.3 · Build 37 · 2026-11-30 -->
+<!-- Housi · V0.3.1.4 · Build 38 · 2026-11-30 -->
 # Housi
 
 Die Webseite von Housi: Musik und eigene Tools aus der Schweiz. Die Startseite zeigt alle Apps und Plugins, jede App hat eine eigene Seite mit Beschreibung und Download.
@@ -24,6 +24,14 @@ Made by Housi · Coded with Claude
 - `Changelog.txt`, `RoadMap.txt`: Versionen und Fahrplan
 
 Die Seite ist rein statisch und braucht keinen Build. Zum Anschauen `index.html` im Browser öffnen.
+
+## Versionsarchive (Abweichung von E15, Freigabe Housi 30.11.2026)
+
+Speicher sparen: Statt jeder Version bleiben nur die **letzten 3 Archive** `Housi-Vx.x.x.x.zip` im Projektordner.
+
+- Beim Bau einer neuen Version das Archiv mit `git archive` aus dem Commit erstellen, ohne `musik/` (die MP3s liegen in Git, die Originale als WAV in `Songs/`), z. B. `git archive --format=zip -o Housi-V0.3.1.4.zip HEAD -- . ":!musik"`
+- Danach das älteste Archiv in den Papierkorb verschieben, sodass 3 übrig bleiben
+- Ältere Versionen lassen sich jederzeit aus dem Git-Verlauf auf GitHub zurückholen
 
 ## Schriften
 

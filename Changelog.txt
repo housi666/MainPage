@@ -1,5 +1,9 @@
-Housi – Changelog · V0.3.1.3 · Build 37 · 2026-11-30
+Housi – Changelog · V0.3.1.4 · Build 38 · 2026-11-30
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.3.1.4 · Build 38 · 30.11.2026 --:--
+- Versionsarchive: nur noch die letzten 3 bleiben, ohne MP3s (rund 3,5 MB statt 32 MB); Abweichung von E15 nach Freigabe Housi, im README festgehalten
+- 34 ältere Archive in den Papierkorb verschoben
 
 V0.3.1.3 · Build 37 · 30.11.2026 --:--
 - fix: Lautstärkeregler wirkte nicht, weil der Browser noch das alte Player-Skript aus dem Zwischenspeicher nutzte; CSS und Skripte werden jetzt mit Versionsnummer geladen (?v=)
