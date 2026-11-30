@@ -2,7 +2,8 @@ Housi – Changelog · V0.3.0.0 · Build 33 · 2026-11-30
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
 
 V0.3.0.0 · Build 33 · 30.11.2026 --:--
-- Versionssprung auf 0.3 nach Entscheid von Housi; Stand: Startseite mit Kategorien Musik, Socials und Programme, App-Seiten, Logos, Screenshots, Web-Apps verlinkt
+** PRE-ALPHA **
+- Versionssprung auf 0.3 und Phasenwechsel zu Pre-Alpha nach Entscheid von Housi; Stand: Startseite mit Kategorien Musik, Socials und Programme, App-Seiten, Logos, Screenshots, Web-Apps verlinkt
 
 V0.1.5.10 · Build 32 · 30.11.2026 --:--
 - Shuttered: Screenshot eingefügt
