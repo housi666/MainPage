@@ -1,4 +1,4 @@
-/* Housi · V0.3.0.0 · Build 33 · 2026-11-30 */
+/* Housi · V0.3.1.0 · Build 34 · 2026-11-30 */
 /* Schrift Inter 4.1 (SIL Open Font License, siehe fonts/Inter-LICENSE.txt) */
 @font-face {
   font-family: "Inter";
@@ -360,4 +360,104 @@ h2 { display: inline-block; padding-bottom: 6px; background: var(--rainbow) left
   font-weight: 700;
   font-size: 18px;
   letter-spacing: .02em;
+}
+
+/* ===== Audioplayer (Musikseite) ===== */
+.player {
+  --accent: #ffd23a;
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+  margin-bottom: 8px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background:
+    var(--gloss),
+    linear-gradient(160deg, color-mix(in srgb, #d01fd0 14%, var(--card)), var(--card) 45%, color-mix(in srgb, #2a6bff 12%, var(--card)));
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 10px 28px -12px rgba(208, 31, 208, .45);
+}
+.player::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: 4px;
+  background: var(--rainbow);
+}
+.pl-head { display: flex; gap: 16px; align-items: center; }
+.pl-cover {
+  flex: 0 0 auto;
+  width: 84px;
+  height: 84px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: #0d0e12 center / cover no-repeat;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), 0 6px 16px -8px rgba(0, 0, 0, .5);
+}
+.pl-cover .logo { font-size: 44px; }
+.pl-cover.has .logo { display: none; }
+.player.playing .pl-cover:not(.has) .logo { animation: pl-pulse 1.6s ease-in-out infinite; }
+@keyframes pl-pulse { 50% { transform: scale(1.08); } }
+.pl-info { min-width: 0; }
+.pl-info .tag { margin-bottom: 4px; }
+.pl-title { margin: 6px 0 2px; font-size: 20px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pl-sub { margin: 0; color: var(--muted); font-size: 14px; }
+
+.pl-bar { display: flex; align-items: center; gap: 10px; margin: 18px 0 14px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pl-seek {
+  --p: 0%;
+  flex: 1;
+  height: 6px;
+  margin: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 6px;
+  background:
+    linear-gradient(90deg, #e8a33d, #ffd23a, #4dd4ff, #2a6bff, #d01fd0) 0 0 / var(--p) 100% no-repeat,
+    color-mix(in srgb, var(--muted) 30%, transparent);
+  cursor: pointer;
+}
+.pl-seek::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: #ffffff; border: 2px solid #d01fd0; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+.pl-seek::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #ffffff; border: 2px solid #d01fd0; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+.pl-seek:disabled { cursor: default; opacity: .5; }
+
+.pl-ctrl { display: flex; justify-content: center; align-items: center; gap: 14px; }
+.pl-ctrl .btn { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border-radius: 50%; cursor: pointer; }
+.pl-ctrl .pl-play { width: 62px; height: 62px; --accent: #d01fd0; }
+.pl-ctrl svg { display: block; width: 20px; height: 20px; fill: currentColor; }
+.pl-ctrl .pl-play svg { width: 26px; height: 26px; }
+.pl-play .i-pause, .player.playing .pl-play .i-play { display: none; }
+.player.playing .pl-play .i-pause { display: block; }
+
+.pl-list { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
+.player.empty .pl-list { display: none; }
+.pl-item {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 8px;
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.pl-item:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.pl-nr { color: var(--muted); font-size: 14px; text-align: right; font-variant-numeric: tabular-nums; }
+.pl-name { font-weight: 600; min-width: 0; }
+.pl-meta { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }
+.pl-meta:empty { display: none; }
+.pl-len { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.now .pl-name { background: var(--rainbow); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.now .pl-nr { color: #d01fd0; font-weight: 700; }
+.missing .pl-item { opacity: .5; }
+
+@media (max-width: 480px) {
+  .pl-cover { width: 64px; height: 64px; }
+  .pl-cover .logo { font-size: 34px; }
+  .pl-title { font-size: 18px; }
 }
