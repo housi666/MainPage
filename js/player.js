@@ -1,4 +1,4 @@
-// Housi · V0.3.1.1 · Build 35 · 2026-11-30
+// Housi · V0.3.1.2 · Build 36 · 2026-11-30
 // Audioplayer der Musikseite: spielt die Songs aus js/songs.js (Dateien im Ordner musik/).
 // Steuerung: Abspielen/Pause, vorheriger/nächster Song, Spulen, Songliste.
 // Am Handy erscheinen Titel und Knöpfe auch im Sperrbildschirm (Media Session).
@@ -19,6 +19,9 @@
   var prevBtn = box.querySelector(".pl-prev");
   var nextBtn = box.querySelector(".pl-next");
   var list = box.querySelector(".pl-list");
+  var volBox = box.querySelector(".pl-vol");
+  var vol = box.querySelector(".pl-volume");
+  var muteBtn = box.querySelector(".pl-mute");
   var current = -1;
   var skips = 0; // fehlende Dateien hintereinander überspringen, aber nicht endlos
   var seeking = false;
@@ -40,6 +43,7 @@
     subEl.textContent = "Bis dahin: Housi auf den Plattformen unten anhören.";
     [playBtn, prevBtn, nextBtn].forEach(function (b) { b.classList.add("off"); b.disabled = true; });
     seek.disabled = true;
+    if (volBox) volBox.hidden = true;
     return;
   }
 
@@ -146,6 +150,36 @@
     if (audio.duration) audio.currentTime = (seek.value / 1000) * audio.duration;
     seeking = false;
   });
+
+  // Lautstärke: Regler und Stumm-Knopf, Einstellung bleibt im Browser gespeichert.
+  // iPhone und iPad erlauben keine Lautstärke per Webseite (dort gelten die Geräte-Tasten): Regler wird ausgeblendet.
+  if (vol && muteBtn) {
+    var saved = parseFloat(localStorage.getItem("housi-volume"));
+    var level = isFinite(saved) ? Math.min(1, Math.max(0, saved)) : 0.8;
+    var lastLevel = level > 0 ? level : 0.8;
+    function applyVol() {
+      audio.volume = level;
+      vol.value = Math.round(level * 100);
+      vol.style.setProperty("--p", (level * 100) + "%");
+      volBox.classList.toggle("muted", level === 0);
+      volBox.classList.toggle("low", level > 0 && level < 0.5);
+      muteBtn.setAttribute("aria-label", level === 0 ? "Ton an" : "Ton aus");
+      try { localStorage.setItem("housi-volume", String(level)); } catch (e) {}
+    }
+    vol.addEventListener("input", function () {
+      level = vol.value / 100;
+      if (level > 0) lastLevel = level;
+      applyVol();
+    });
+    muteBtn.addEventListener("click", function () {
+      level = level > 0 ? 0 : lastLevel;
+      applyVol();
+    });
+    var probeVol = new Audio();
+    probeVol.volume = 0.5;
+    if (probeVol.volume !== 0.5) volBox.hidden = true;
+    applyVol();
+  }
 
   if ("mediaSession" in navigator) {
     var ms = navigator.mediaSession;
