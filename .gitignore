@@ -1,7 +1,9 @@
-# Housi · V0.3.1.0 · Build 34 · 2026-11-30
+# Housi · V0.3.1.1 · Build 35 · 2026-11-30
 # Versionsarchive bleiben lokal (E15)
 *.zip
 Thumbs.db
 desktop.ini
 # Quelldatei des Mx3-Logos bleibt lokal (gross, mit eingebettetem Bild)
 bilder/logos/mx3-quelle.svg
+# Original-WAVs der Songs bleiben lokal, online liegen die MP3s in musik/
+Songs/
