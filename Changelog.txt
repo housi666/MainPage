@@ -1,5 +1,9 @@
-Housi – Changelog · V0.3.1.1 · Build 35 · 2026-11-30
+Housi – Changelog · V0.3.1.2 · Build 36 · 2026-11-30
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.3.1.2 · Build 36 · 30.11.2026 --:--
+- Audioplayer: Lautstärkeregler mit Stumm-Knopf, die Einstellung bleibt im Browser gespeichert
+- iPhone/iPad: Regler ausgeblendet, dort regeln die Geräte-Tasten die Lautstärke
 
 V0.3.1.1 · Build 35 · 30.11.2026 --:--
 - Audioplayer: fünf Songs von Housi eingefügt (Scheissegal, Lääri Ouge, Gfiggti Wält, Misse, No One), aus den WAVs in MP3 umgewandelt
