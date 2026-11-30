@@ -1,5 +1,9 @@
-Housi – Changelog · V0.3.1.2 · Build 36 · 2026-11-30
+Housi – Changelog · V0.3.1.3 · Build 37 · 2026-11-30
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.3.1.3 · Build 37 · 30.11.2026 --:--
+- fix: Lautstärkeregler wirkte nicht, weil der Browser noch das alte Player-Skript aus dem Zwischenspeicher nutzte; CSS und Skripte werden jetzt mit Versionsnummer geladen (?v=)
+- Stumm-Knopf rund und glänzend wie die anderen Player-Knöpfe
 
 V0.3.1.2 · Build 36 · 30.11.2026 --:--
 - Audioplayer: Lautstärkeregler mit Stumm-Knopf, die Einstellung bleibt im Browser gespeichert

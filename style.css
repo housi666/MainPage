@@ -1,4 +1,4 @@
-/* Housi · V0.3.1.2 · Build 36 · 2026-11-30 */
+/* Housi · V0.3.1.3 · Build 37 · 2026-11-30 */
 /* Schrift Inter 4.1 (SIL Open Font License, siehe fonts/Inter-LICENSE.txt) */
 @font-face {
   font-family: "Inter";
@@ -465,9 +465,8 @@ h2 { display: inline-block; padding-bottom: 6px; background: var(--rainbow) left
 /* Lautstärke */
 .pl-vol { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 14px auto 0; max-width: 260px; }
 .pl-vol[hidden] { display: none; }
-.pl-mute { flex: 0 0 auto; display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer; }
-.pl-mute:hover { color: var(--text); }
-.pl-mute svg { width: 22px; height: 22px; fill: currentColor; }
+.pl-mute { flex: 0 0 auto; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; cursor: pointer; --accent: #2a6bff; }
+.pl-mute svg { display: block; width: 20px; height: 20px; fill: currentColor; }
 .pl-mute .x { display: none; }
 .pl-vol.low .w2 { display: none; }
 .pl-vol.muted .w1, .pl-vol.muted .w2 { display: none; }
