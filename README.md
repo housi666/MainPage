@@ -1,4 +1,4 @@
-<!-- Housi · V0.3.2.0 · Build 39 · 2026-12-01 -->
+<!-- Housi · V0.3.3.0 · Build 40 · 2026-12-01 -->
 # Housi
 
 Die Webseite von Housi: Musik und eigene Tools aus der Schweiz. Die Startseite zeigt alle Apps und Plugins, jede App hat eine eigene Seite mit Beschreibung und Download.
@@ -16,6 +16,7 @@ Made by Housi · Coded with Claude
 - `js/songs.js`: Songliste des Players (Titel, Datei, Jahr, Cover)
 - `js/video.js`: Videoplayer der Musikseite (lädt YouTube erst nach Klick)
 - `js/videos.js`: Liste der Lyricvideos (Titel, YouTube-ID, Vorschaubild)
+- `js/fold.js`: Auf- und Zuklappen der Player, Zustand bleibt im Browser gespeichert
 - `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: Browser-Icon
 - `fonts/`: Schriften (siehe unten)
 - `bilder/`: Anzeigebilder der Kategorien und App-Karten
