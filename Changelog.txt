@@ -1,5 +1,10 @@
-Housi – Changelog · V0.3.1.4 · Build 38 · 2026-11-30
+Housi – Changelog · V0.3.2.0 · Build 39 · 2026-12-01
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.3.2.0 · Build 39 · 01.12.2026 --:--
+- Musikseite: Videoplayer «Lyricvideos» mit Gfiggti Wält, No One und Misse von YouTube @HousiMusic
+- Datenschutz: Vorschaubilder liegen lokal, YouTube lädt erst nach Klick auf Abspielen (youtube-nocookie.com)
+- Video und Audioplayer laufen nie gleichzeitig: Startet das eine, hält das andere an
 
 V0.3.1.4 · Build 38 · 30.11.2026 --:--
 - Versionsarchive: nur noch die letzten 3 bleiben, ohne MP3s (rund 3,5 MB statt 32 MB); Abweichung von E15 nach Freigabe Housi, im README festgehalten

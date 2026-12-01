@@ -1,4 +1,4 @@
-<!-- Housi · Kategorie Musik · V0.3.1.4 · Build 38 · 2026-11-30 -->
+<!-- Housi · Kategorie Musik · V0.3.2.0 · Build 39 · 2026-12-01 -->
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Musik · Housi</title>
 <meta name="description" content="Housis Musik auf Spotify, Apple Music, YouTube, Bandcamp und weiteren Plattformen.">
-<link rel="stylesheet" href="../style.css?v=0.3.1.4">
+<link rel="stylesheet" href="../style.css?v=0.3.2.0">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -18,7 +18,7 @@
 <main class="wrap app" style="--accent:#ffd23a">
   <a class="back" href="../index.html">← Startseite</a>
   <h1>Musik</h1>
-  <p class="lead">Housis eigene Musik zum Streamen, Herunterladen und Unterstützen. Direkt hier anhören oder auf deiner Lieblingsplattform.</p>
+  <p class="lead">Housis eigene Musik zum Streamen, Herunterladen und Unterstützen. Direkt hier anhören, Lyricvideos schauen oder auf deiner Lieblingsplattform streamen.</p>
 
   <h2>Anhören</h2>
   <section class="player" data-base="../musik/" aria-label="Audioplayer">
@@ -46,6 +46,17 @@
     </div>
     <ol class="pl-list"></ol>
     <audio preload="metadata"></audio>
+  </section>
+
+  <h2>Lyricvideos</h2>
+  <section class="vplayer" data-bilder="../bilder/videos/" aria-label="Videoplayer">
+    <div class="vp-stage"></div>
+    <div class="vp-info">
+      <h3 class="vp-title"></h3>
+      <p class="vp-sub"></p>
+    </div>
+    <ul class="vp-list"></ul>
+    <p class="note vp-note">Beim Abspielen wird das Video von YouTube geladen (youtube-nocookie.com). Alle Videos auf <a href="https://www.youtube.com/@HousiMusic" target="_blank" rel="noopener">YouTube @HousiMusic ↗</a></p>
   </section>
 
   <h2>Plattformen</h2>
@@ -124,13 +135,15 @@
 </main>
 <footer class="foot">
   <div class="wrap">
-    <p><span class="logo">Housi</span> · V0.3.1.4 · Made by Housi · Coded with Claude</p>
+    <p><span class="logo">Housi</span> · V0.3.2.0 · Made by Housi · Coded with Claude</p>
     <p>Support: <a href="https://www.instagram.com/housi_666" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@housi_666" target="_blank" rel="noopener">TikTok</a></p>
     <p class="small">Logo-Schrift: Hypik von Matt Cole Wilson, <a href="https://mattcolewilson.com/resources" target="_blank" rel="noopener">https://mattcolewilson.com/resources</a></p>
   </div>
 </footer>
-<script src="../js/songs.js?v=0.3.1.4"></script>
-<script src="../js/player.js?v=0.3.1.4"></script>
-<script src="../js/shine.js?v=0.3.1.4"></script>
+<script src="../js/songs.js?v=0.3.2.0"></script>
+<script src="../js/player.js?v=0.3.2.0"></script>
+<script src="../js/videos.js?v=0.3.2.0"></script>
+<script src="../js/video.js?v=0.3.2.0"></script>
+<script src="../js/shine.js?v=0.3.2.0"></script>
 </body>
 </html>

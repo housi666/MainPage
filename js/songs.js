@@ -1,4 +1,4 @@
-// Housi · V0.3.1.4 · Build 38 · 2026-11-30
+// Housi · V0.3.2.0 · Build 39 · 2026-12-01
 // Songliste für den Audioplayer auf der Musikseite.
 // So kommt ein Song dazu:
 //   1. MP3-Datei in den Ordner musik/ legen (Dateiname ohne Leerzeichen und Umlaute, z. B. gfiggti-waelt.mp3)
