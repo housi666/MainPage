@@ -1,5 +1,10 @@
-Housi – Changelog · V0.3.3.1 · Build 41 · 2026-12-01
+Housi – Changelog · V0.5.0.0 · Build 42 · 2026-12-01
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.0.0 · Build 42 · 01.12.2026 --:--
+- Versionssprung auf 0.5 nach Entscheid von Housi
+- Audioplayer als Hintergrundplayer: Sperrbildschirm zeigt Titel, HG-Logo und Fortschritt, mit Pause/Play, vor/zurück, 10 s spulen und Springen im Balken
+- Wechsel zum nächsten Song funktioniert auch bei gesperrtem Handy
 
 V0.3.3.1 · Build 41 · 01.12.2026 --:--
 - Startseite: Karte Musik nennt Player und Lyricvideos, Zähler «5 Songs · 3 Videos · 10 Plattformen»
