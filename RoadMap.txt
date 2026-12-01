@@ -1,4 +1,4 @@
-Housi · V0.3.3.0 · Build 40 · 2026-12-01 · Pre-Alpha
+Housi · V0.3.3.1 · Build 41 · 2026-12-01 · Pre-Alpha
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -33,6 +33,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-12-01: Infos auf den Karten der Startseite aktualisiert (Klein)
 - 2026-12-01: Player auf- und zuklappbar (Klein)
 - 2026-12-01: Videoplayer für die Lyricvideos (Mittel)
 - 2026-11-30: Versionsarchive auf die letzten 3 begrenzt, ohne MP3s (Klein)
