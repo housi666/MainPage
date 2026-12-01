@@ -1,5 +1,10 @@
-Housi – Changelog · V0.3.3.0 · Build 40 · 2026-12-01
+Housi – Changelog · V0.3.3.1 · Build 41 · 2026-12-01
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.3.3.1 · Build 41 · 01.12.2026 --:--
+- Startseite: Karte Musik nennt Player und Lyricvideos, Zähler «5 Songs · 3 Videos · 10 Plattformen»
+- Socials: Text nennt neben housi_666 auch Linktree, GitHub und T.2.B (statt «überall als housi_666»)
+- fix: Überschrift «MainPage» ragte auf schmalen Handys über den Rand
 
 V0.3.3.0 · Build 40 · 01.12.2026 --:--
 - Musikseite: Audio- und Videoplayer lassen sich über ihre Überschrift auf- und zuklappen, der Browser merkt sich den Zustand

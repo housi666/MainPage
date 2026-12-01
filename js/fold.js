@@ -1,4 +1,4 @@
-// Housi · V0.3.3.0 · Build 40 · 2026-12-01
+// Housi · V0.3.3.1 · Build 41 · 2026-12-01
 // Auf- und Zuklappen der Player auf der Musikseite. Der Zustand bleibt im Browser gespeichert.
 // Zugeklappter Audioplayer spielt weiter, die Überschrift zeigt dann den laufenden Song.
 // Zugeklappter Videoplayer stoppt das Video (zurück zum Vorschaubild).
