@@ -1,4 +1,4 @@
-// Housi · V0.3.3.1 · Build 41 · 2026-12-01
+// Housi · V0.5.0.0 · Build 42 · 2026-12-01
 // Audioplayer der Musikseite: spielt die Songs aus js/songs.js (Dateien im Ordner musik/).
 // Steuerung: Abspielen/Pause, vorheriger/nächster Song, Spulen, Songliste.
 // Am Handy erscheinen Titel und Knöpfe auch im Sperrbildschirm (Media Session).
@@ -23,6 +23,7 @@
   var vol = box.querySelector(".pl-volume");
   var muteBtn = box.querySelector(".pl-mute");
   var current = -1;
+  var coverFallback = box.getAttribute("data-cover") || "";
   var skips = 0; // fehlende Dateien hintereinander überspringen, aber nicht endlos
   var seeking = false;
   var wantPlay = false;
@@ -96,7 +97,8 @@
         title: s.titel,
         artist: "Housi",
         album: s.info || "",
-        artwork: s.cover ? [{ src: new URL(base + s.cover, location.href).href }] : []
+        // Ohne eigenes Cover zeigt der Sperrbildschirm das HG-Logo
+        artwork: [{ src: new URL(s.cover ? base + s.cover : coverFallback, location.href).href, sizes: "512x512", type: s.cover && /.jpe?g$/i.test(s.cover) ? "image/jpeg" : "image/png" }]
       });
     }
     wantPlay = !!play;
@@ -112,20 +114,34 @@
     if (d < 0 && audio.currentTime > 3) { audio.currentTime = 0; return; }
     load((current < 0 ? 0 : current) + d, !audio.paused || current < 0);
   }
+  var lastPos = 0;
+  function msState(s) { if ("mediaSession" in navigator) navigator.mediaSession.playbackState = s; }
+  function msPos() {
+    lastPos = audio.currentTime;
+    if (!("mediaSession" in navigator) || !navigator.mediaSession.setPositionState) return;
+    if (!isFinite(audio.duration) || audio.duration <= 0) return;
+    try {
+      navigator.mediaSession.setPositionState({ duration: audio.duration, playbackRate: audio.playbackRate || 1, position: Math.min(audio.currentTime, audio.duration) });
+    } catch (e) {}
+  }
   function setFill(p) { seek.style.setProperty("--p", (p * 100) + "%"); }
 
   playBtn.addEventListener("click", toggle);
   prevBtn.addEventListener("click", function () { step(-1); });
   nextBtn.addEventListener("click", function () { step(1); });
 
-  audio.addEventListener("play", function () { box.classList.add("playing"); playBtn.setAttribute("aria-label", "Pause"); });
-  audio.addEventListener("pause", function () { box.classList.remove("playing"); playBtn.setAttribute("aria-label", "Abspielen"); });
-  audio.addEventListener("loadedmetadata", function () { durEl.textContent = fmt(audio.duration); });
+  audio.addEventListener("play", function () { box.classList.add("playing"); playBtn.setAttribute("aria-label", "Pause"); msState("playing"); });
+  audio.addEventListener("pause", function () { box.classList.remove("playing"); playBtn.setAttribute("aria-label", "Abspielen"); msState("paused"); });
+  audio.addEventListener("loadedmetadata", function () { durEl.textContent = fmt(audio.duration); msPos(); });
+  audio.addEventListener("seeked", msPos);
+  audio.addEventListener("ratechange", msPos);
   audio.addEventListener("timeupdate", function () {
     if (seeking || !audio.duration) return;
     var p = audio.currentTime / audio.duration;
     seek.value = Math.round(p * 1000); setFill(p);
     timeEl.textContent = fmt(audio.currentTime);
+    // Fortschrittsbalken im Sperrbildschirm etwa alle 5 Sekunden nachführen
+    if (Math.abs(audio.currentTime - lastPos) > 5) msPos();
   });
   audio.addEventListener("ended", function () {
     if (current < songs.length - 1) load(current + 1, true);
@@ -181,12 +197,22 @@
     applyVol();
   }
 
+  // Hintergrund und Sperrbildschirm (Media Session): Titel, Bild, Fortschritt und Knöpfe.
+  // Der Song läuft am gesperrten Handy weiter, auch der Wechsel zum nächsten Song.
   if ("mediaSession" in navigator) {
     var ms = navigator.mediaSession;
-    ms.setActionHandler("play", function () { audio.play(); });
-    ms.setActionHandler("pause", function () { audio.pause(); });
-    ms.setActionHandler("previoustrack", function () { step(-1); });
-    ms.setActionHandler("nexttrack", function () { step(1); });
+    var on = function (name, fn) { try { ms.setActionHandler(name, fn); } catch (e) {} };
+    on("play", function () { wantPlay = true; audio.play().catch(function () {}); });
+    on("pause", function () { wantPlay = false; audio.pause(); });
+    on("stop", function () { wantPlay = false; audio.pause(); audio.currentTime = 0; });
+    on("previoustrack", function () { step(-1); });
+    on("nexttrack", function () { step(1); });
+    on("seekbackward", function (d) { audio.currentTime = Math.max(0, audio.currentTime - ((d && d.seekOffset) || 10)); });
+    on("seekforward", function (d) { if (audio.duration) audio.currentTime = Math.min(audio.duration - 0.5, audio.currentTime + ((d && d.seekOffset) || 10)); });
+    on("seekto", function (d) {
+      if (!d || !isFinite(d.seekTime)) return;
+      if (d.fastSeek && "fastSeek" in audio) audio.fastSeek(d.seekTime); else audio.currentTime = d.seekTime;
+    });
   }
 
   // Ersten Song anzeigen, aber nicht automatisch abspielen
