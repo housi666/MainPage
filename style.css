@@ -1,4 +1,4 @@
-/* Housi · V0.3.2.0 · Build 39 · 2026-12-01 */
+/* Housi · V0.3.3.0 · Build 40 · 2026-12-01 */
 /* Schrift Inter 4.1 (SIL Open Font License, siehe fonts/Inter-LICENSE.txt) */
 @font-face {
   font-family: "Inter";
@@ -557,3 +557,24 @@ h2 { display: inline-block; padding-bottom: 6px; background: var(--rainbow) left
   .vp-info { padding: 12px 14px 0; }
   .vp-note { margin: 12px 14px 0; }
 }
+
+/* Klappbare Player (Musikseite) */
+.fold-head { display: block; background: none; padding: 0; }
+.fold {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 0 6px;
+  border: 0;
+  background: var(--rainbow) left bottom / 48px 3px no-repeat;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.fold:hover { color: #d01fd0; }
+.fold-chev { width: 20px; height: 20px; transition: transform .2s; }
+.fold[aria-expanded="false"] .fold-chev { transform: rotate(-90deg); }
+.fold-now { display: none; font-size: 14px; font-weight: 500; color: var(--muted); }
+.fold[aria-expanded="false"] .fold-now:not(:empty) { display: inline; }
+.player[hidden], .vplayer[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .fold-chev { transition: none; } }

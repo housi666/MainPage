@@ -1,5 +1,9 @@
-Housi – Changelog · V0.3.2.0 · Build 39 · 2026-12-01
+Housi – Changelog · V0.3.3.0 · Build 40 · 2026-12-01
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.3.3.0 · Build 40 · 01.12.2026 --:--
+- Musikseite: Audio- und Videoplayer lassen sich über ihre Überschrift auf- und zuklappen, der Browser merkt sich den Zustand
+- Zugeklappter Audioplayer spielt weiter und zeigt den laufenden Song in der Überschrift; Zuklappen des Videoplayers stoppt das Video
 
 V0.3.2.0 · Build 39 · 01.12.2026 --:--
 - Musikseite: Videoplayer «Lyricvideos» mit Gfiggti Wält, No One und Misse von YouTube @HousiMusic
