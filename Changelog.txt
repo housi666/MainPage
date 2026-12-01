@@ -1,5 +1,10 @@
-Housi – Changelog · V0.5.0.0 · Build 42 · 2026-12-01
+Housi – Changelog · V0.5.1.0 · Build 43 · 2026-12-02
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.0 · Build 43 · 02.12.2026 --:--
+- Andere Software: neue App Taschtatur (eigene Android-Tastatur, Pre-Alpha) mit Karte und App-Seite, Akzent Neon-Pink
+- Download «Noch nicht verfügbar», bis das Repo housi666/Taschtatur öffentlich ist
+- Startseite: Andere Software jetzt «3 Apps», Texte nennen Windows und Android
 
 V0.5.0.0 · Build 42 · 01.12.2026 --:--
 - Versionssprung auf 0.5 nach Entscheid von Housi

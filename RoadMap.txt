@@ -1,10 +1,10 @@
-Housi · V0.5.0.0 · Build 42 · 2026-12-01 · Pre-Alpha
+Housi · V0.5.1.0 · Build 43 · 2026-12-02 · Pre-Alpha
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
 [x] Pre-Alpha ab V0.3.0.0 (Seite online, alle Kategorien)
 [x] Abgleich mit dem Regelwerk (Logo-Schrift, Fusszeile, Knöpfe, Lyricster)
-[ ] Screenshots der Apps einfügen (Dateien in screenshots/, Namen wie die Seiten; StageMate, RoutedMidi, Drummed und Shuttered erledigt; offen: SetlistCreator, ScreenSaver, Lyricster)
+[ ] Screenshots der Apps einfügen (Dateien in screenshots/, Namen wie die Seiten; StageMate, RoutedMidi, Drummed und Shuttered erledigt; offen: SetlistCreator, ScreenSaver, Lyricster, Taschtatur)
 [x] Schrift Inter mitliefern (Dateien in fonts/)
 [ ] Anzeigebild für die Kategorie Andere Software (DAW-Plugins und Band-Apps erledigt)
 [ ] Anzeigebilder für die App-Karten (StageMate, SetlistCreator, RoutedMidi, Drummed und Shuttered erledigt; offen: Lyricster, ScreenSaver)
@@ -13,6 +13,7 @@ FAHRPLAN
 [x] Online-Adresse festlegen: https://housi666.github.io/MainPage/ (Repo housi666/MainPage)
 [x] GitHub Pages eingeschaltet (main, /root), Seite ist online
 [ ] Icons (SM, SC, SH, RM, HOS) einbinden
+[ ] Taschtatur: Download-Knopf auf GitHub-Releases umstellen, sobald das Repo öffentlich ist
 [x] Echtes Logo für Mx3.ch
 [x] Videoplayer für Housis Lyricvideos (YouTube @HousiMusic)
 [x] Audioplayer für alle Songs von Housi
@@ -33,6 +34,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-12-02: Taschtatur in Andere Software (Klein)
 - 2026-12-01: Version 0.5.0.0 (Entscheid Housi)
 - 2026-12-01: Audioplayer als Hintergrundplayer mit Sperrbildschirm-Steuerung (Mittel)
 - 2026-12-01: Infos auf den Karten der Startseite aktualisiert (Klein)
