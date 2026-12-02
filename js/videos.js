@@ -1,4 +1,4 @@
-// Housi · V0.5.1.1 · Build 44 · 2026-12-02
+// Housi · V0.5.1.2 · Build 45 · 2026-12-02
 // Lyricvideos für den Videoplayer auf der Musikseite (Videos liegen auf YouTube @HousiMusic).
 // So kommt ein Video dazu:
 //   1. YouTube-ID aus dem Link nehmen (youtube.com/watch?v=ID)

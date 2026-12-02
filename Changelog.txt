@@ -1,5 +1,8 @@
-Housi – Changelog · V0.5.1.1 · Build 44 · 2026-12-02
+Housi – Changelog · V0.5.1.2 · Build 45 · 2026-12-02
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.2 · Build 45 · 02.12.2026 --:--
+- Andere Software: Anzeigebild für die Taschtatur-Karte
 
 V0.5.1.1 · Build 44 · 02.12.2026 --:--
 - Taschtatur: Screenshot vom Handy eingefügt, im Hochformat dargestellt (neue Variante .shot.phone)
