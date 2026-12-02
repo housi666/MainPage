@@ -1,4 +1,4 @@
-Housi · V0.5.1.1 · Build 44 · 2026-12-02 · Pre-Alpha
+Housi · V0.5.1.2 · Build 45 · 2026-12-02 · Pre-Alpha
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -7,7 +7,7 @@ FAHRPLAN
 [ ] Screenshots der Apps einfügen (Dateien in screenshots/, Namen wie die Seiten; StageMate, RoutedMidi, Drummed, Shuttered und Taschtatur erledigt; offen: SetlistCreator, ScreenSaver, Lyricster)
 [x] Schrift Inter mitliefern (Dateien in fonts/)
 [ ] Anzeigebild für die Kategorie Andere Software (DAW-Plugins und Band-Apps erledigt)
-[ ] Anzeigebilder für die App-Karten (StageMate, SetlistCreator, RoutedMidi, Drummed und Shuttered erledigt; offen: Lyricster, ScreenSaver)
+[ ] Anzeigebilder für die App-Karten (StageMate, SetlistCreator, RoutedMidi, Drummed, Shuttered und Taschtatur erledigt; offen: Lyricster, ScreenSaver)
 [x] Musikseite mit allen Plattformen (Bandcamp-Einbettung offen)
 [x] Web-Adressen von StageMate und SetlistCreator eintragen
 [x] Online-Adresse festlegen: https://housi666.github.io/MainPage/ (Repo housi666/MainPage)
@@ -34,6 +34,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-12-02: Anzeigebild Taschtatur (Klein)
 - 2026-12-02: Screenshot Taschtatur (Klein)
 - 2026-12-02: Taschtatur in Andere Software (Klein)
 - 2026-12-01: Version 0.5.0.0 (Entscheid Housi)
