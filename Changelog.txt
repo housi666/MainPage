@@ -1,5 +1,8 @@
-Housi – Changelog · V0.5.1.0 · Build 43 · 2026-12-02
+Housi – Changelog · V0.5.1.1 · Build 44 · 2026-12-02
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.1 · Build 44 · 02.12.2026 --:--
+- Taschtatur: Screenshot vom Handy eingefügt, im Hochformat dargestellt (neue Variante .shot.phone)
 
 V0.5.1.0 · Build 43 · 02.12.2026 --:--
 - Andere Software: neue App Taschtatur (eigene Android-Tastatur, Pre-Alpha) mit Karte und App-Seite, Akzent Neon-Pink
