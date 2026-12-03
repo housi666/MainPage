@@ -1,4 +1,4 @@
-<!-- Housi · Kategorie Musik · V0.5.1.3 · Build 46 · 2026-12-03 -->
+<!-- Housi · Kategorie Musik · V0.5.1.4 · Build 47 · 2026-12-03 -->
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Musik · Housi</title>
 <meta name="description" content="Housis Songs anhören, Lyricvideos schauen und Housi auf Spotify, Apple Music, YouTube, Bandcamp und weiteren Plattformen finden.">
-<link rel="stylesheet" href="../style.css?v=0.5.1.3">
+<link rel="stylesheet" href="../style.css?v=0.5.1.4">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -21,7 +21,7 @@
   <p class="lead">Housis eigene Musik zum Streamen, Herunterladen und Unterstützen. Direkt hier anhören, Lyricvideos schauen oder auf deiner Lieblingsplattform streamen.</p>
 
   <h2 class="fold-head"><button class="fold" type="button" aria-expanded="true" aria-controls="audioplayer" data-fold="audio">Anhören <span class="fold-now"></span><svg class="fold-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-  <section id="audioplayer" class="player" data-base="../musik/" data-cover="../bilder/cover-housi.png" aria-label="Audioplayer">
+  <section id="audioplayer" class="player" data-liste="../daten/songs.json" data-base="../musik/" data-cover="../bilder/cover-housi.png" aria-label="Audioplayer">
     <div class="pl-head">
       <div class="pl-cover" aria-hidden="true"><span class="logo">H</span></div>
       <div class="pl-info">
@@ -49,7 +49,7 @@
   </section>
 
   <h2 class="fold-head"><button class="fold" type="button" aria-expanded="true" aria-controls="videoplayer" data-fold="video">Lyricvideos <svg class="fold-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-  <section id="videoplayer" class="vplayer" data-bilder="../bilder/videos/" aria-label="Videoplayer">
+  <section id="videoplayer" class="vplayer" data-liste="../daten/videos.json" data-bilder="../bilder/videos/" aria-label="Videoplayer">
     <div class="vp-stage"></div>
     <div class="vp-info">
       <h3 class="vp-title"></h3>
@@ -135,16 +135,15 @@
 </main>
 <footer class="foot">
   <div class="wrap">
-    <p><span class="logo">Housi</span> · V0.5.1.3 · Made by Housi · Coded with Claude</p>
+    <p><span class="logo">Housi</span> · V0.5.1.4 · Made by Housi · Coded with Claude</p>
     <p>Support: <a href="https://www.instagram.com/housi_666" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@housi_666" target="_blank" rel="noopener">TikTok</a></p>
     <p class="small">Logo-Schrift: Hypik von Matt Cole Wilson, <a href="https://mattcolewilson.com/resources" target="_blank" rel="noopener">https://mattcolewilson.com/resources</a></p>
   </div>
 </footer>
-<script src="../js/songs.js?v=0.5.1.3"></script>
-<script src="../js/player.js?v=0.5.1.3"></script>
-<script src="../js/videos.js?v=0.5.1.3"></script>
-<script src="../js/video.js?v=0.5.1.3"></script>
-<script src="../js/fold.js?v=0.5.1.3"></script>
-<script src="../js/shine.js?v=0.5.1.3"></script>
+<script src="../js/liste.js?v=0.5.1.4"></script>
+<script src="../js/player.js?v=0.5.1.4"></script>
+<script src="../js/video.js?v=0.5.1.4"></script>
+<script src="../js/fold.js?v=0.5.1.4"></script>
+<script src="../js/shine.js?v=0.5.1.4"></script>
 </body>
 </html>

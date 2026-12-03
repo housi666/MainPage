@@ -1,12 +1,15 @@
-// Housi · V0.5.1.3 · Build 46 · 2026-12-03
-// Audioplayer der Musikseite: spielt die Songs aus js/songs.js (Dateien im Ordner musik/).
+// Housi · V0.5.1.4 · Build 47 · 2026-12-03
+// Audioplayer der Musikseite: spielt die Songs aus daten/songs.json (Dateien im Ordner musik/).
 // Steuerung: Abspielen/Pause, vorheriger/nächster Song, Spulen, Songliste.
 // Am Handy erscheinen Titel und Knöpfe auch im Sperrbildschirm (Media Session).
 (function () {
   var box = document.querySelector(".player");
   if (!box) return;
   var base = box.getAttribute("data-base") || "";
-  var songs = (window.HOUSI_SONGS || []).filter(function (s) { return s && s.titel && s.datei; });
+  window.housiListe(box.getAttribute("data-liste")).then(start);
+
+  function start(liste) {
+  var songs = (liste || []).filter(function (s) { return s && s.titel && s.datei; });
 
   var audio = box.querySelector("audio");
   var titleEl = box.querySelector(".pl-title");
@@ -40,8 +43,8 @@
   // Keine Songs: Player bleibt sichtbar, Knöpfe sind aus
   if (!songs.length) {
     box.classList.add("empty");
-    titleEl.textContent = "Songs folgen bald";
-    subEl.textContent = "Bis dahin: Housi auf den Plattformen unten anhören.";
+    titleEl.textContent = liste ? "Songs folgen bald" : "Songs konnten nicht geladen werden";
+    subEl.textContent = liste ? "Bis dahin: Housi auf den Plattformen unten anhören." : "Bitte die Seite neu laden oder Housi auf den Plattformen unten anhören.";
     [playBtn, prevBtn, nextBtn].forEach(function (b) { b.classList.add("off"); b.disabled = true; });
     seek.disabled = true;
     if (volBox) volBox.hidden = true;
@@ -217,4 +220,5 @@
 
   // Ersten Song anzeigen, aber nicht automatisch abspielen
   load(0, false);
+  }
 })();

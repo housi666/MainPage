@@ -1,5 +1,9 @@
-Housi – Changelog · V0.5.1.3 · Build 46 · 2026-12-03
+Housi – Changelog · V0.5.1.4 · Build 47 · 2026-12-03
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.4 · Build 47 · 03.12.2026 --:--
+- fix: neue Songs erschienen am Handy erst nach bis zu 10 Minuten (Zwischenspeicher von GitHub Pages)
+- Song- und Videoliste liegen neu in daten/songs.json und daten/videos.json und werden bei jedem Aufruf frisch geladen (js/liste.js); js/songs.js und js/videos.js entfallen
 
 V0.5.1.3 · Build 46 · 03.12.2026 --:--
 - Audioplayer: neuer Song «Proxima Centauri» (Premaster) zuoberst; Original bleibt lokal in Songs/

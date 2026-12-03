@@ -1,4 +1,4 @@
-<!-- Housi · V0.5.1.3 · Build 46 · 2026-12-03 -->
+<!-- Housi · V0.5.1.4 · Build 47 · 2026-12-03 -->
 # Housi
 
 Die Webseite von Housi: Musik und eigene Tools aus der Schweiz. Die Startseite zeigt alle Apps und Plugins, jede App hat eine eigene Seite mit Beschreibung und Download.
@@ -13,9 +13,8 @@ Made by Housi · Coded with Claude
 - `style.css`: Gestaltung, Hell- und Dunkelmodus
 - `js/shine.js`: Glanz der Knöpfe und Klick-Rückmeldung
 - `js/player.js`: Audioplayer der Musikseite
-- `js/songs.js`: Songliste des Players (Titel, Datei, Jahr, Cover)
+- `js/liste.js`: lädt Song- und Videoliste bei jedem Aufruf frisch (am Zwischenspeicher vorbei)
 - `js/video.js`: Videoplayer der Musikseite (lädt YouTube erst nach Klick)
-- `js/videos.js`: Liste der Lyricvideos (Titel, YouTube-ID, Vorschaubild)
 - `js/fold.js`: Auf- und Zuklappen der Player, Zustand bleibt im Browser gespeichert
 - `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: Browser-Icon
 - `fonts/`: Schriften (siehe unten)
@@ -25,6 +24,8 @@ Made by Housi · Coded with Claude
 - `bilder/cover-housi.png`: HG-Logo als Bild im Sperrbildschirm, wenn ein Song kein eigenes Cover hat
 - `screenshots/`: Bilder der Apps, Dateiname wie die Seite (z. B. `stagemate.png`)
 - `musik/`: MP3-Dateien (und Cover) für den Audioplayer
+- `daten/songs.json`: Songliste des Players. Pro Song `titel` und `datei` (Pflicht), dazu `jahr`, `info`, `cover` (freiwillig). Reihenfolge = Reihenfolge im Player
+- `daten/videos.json`: Lyricvideos. Pro Video `titel`, `id` (YouTube-ID), `bild` (Vorschaubild in `bilder/videos/`), `datum`
 - Nach jedem Update in allen Seiten `?v=` bei `style.css` und `js/*.js` auf die neue Version setzen, sonst laden Browser bis zu 10 Minuten die alten Dateien (GitHub Pages Cache)
 - `Changelog.txt`, `RoadMap.txt`: Versionen und Fahrplan
 
