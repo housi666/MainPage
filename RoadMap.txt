@@ -1,4 +1,4 @@
-Housi · V0.5.1.3 · Build 46 · 2026-12-03 · Pre-Alpha
+Housi · V0.5.1.4 · Build 47 · 2026-12-03 · Pre-Alpha
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -35,6 +35,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-12-03: Song- und Videoliste immer frisch geladen (Klein)
 - 2026-12-03: Song Proxima Centauri im Audioplayer (Klein)
 - 2026-12-02: Anzeigebild Taschtatur (Klein)
 - 2026-12-02: Screenshot Taschtatur (Klein)

@@ -1,12 +1,15 @@
-// Housi · V0.5.1.3 · Build 46 · 2026-12-03
-// Videoplayer der Musikseite: zeigt die Lyricvideos aus js/videos.js.
+// Housi · V0.5.1.4 · Build 47 · 2026-12-03
+// Videoplayer der Musikseite: zeigt die Lyricvideos aus daten/videos.json.
 // Datenschutz: Bis zum Klick auf Abspielen lädt die Seite nichts von YouTube (Vorschaubilder liegen lokal),
 // danach über youtube-nocookie.com.
 (function () {
   var box = document.querySelector(".vplayer");
   if (!box) return;
   var imgBase = box.getAttribute("data-bilder") || "";
-  var videos = (window.HOUSI_VIDEOS || []).filter(function (v) { return v && v.id && v.titel; });
+  window.housiListe(box.getAttribute("data-liste")).then(start);
+
+  function start(liste) {
+  var videos = (liste || []).filter(function (v) { return v && v.id && v.titel; });
   var stage = box.querySelector(".vp-stage");
   var titleEl = box.querySelector(".vp-title");
   var subEl = box.querySelector(".vp-sub");
@@ -88,4 +91,5 @@
   box.addEventListener("vp-stop", function () { poster(current); });
 
   select(0, false);
+  }
 })();
