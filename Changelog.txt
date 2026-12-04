@@ -1,5 +1,8 @@
-Housi – Changelog · V0.5.1.5 · Build 48 · 2026-12-04
+Housi – Changelog · V0.5.1.6 · Build 49 · 2026-12-04
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.6 · Build 49 · 04.12.2026 --:--
+- Musikseite: Etikett «Öffnet …» auf den 10 Plattform-Karten entfernt
 
 V0.5.1.5 · Build 48 · 04.12.2026 --:--
 - fix: Housi-H im Bild des Audioplayers war links abgeschnitten (mehr Platz für die schräge Hypik-Schrift)
