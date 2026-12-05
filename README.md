@@ -1,4 +1,4 @@
-<!-- Housi · V0.5.1.10 · Build 53 · 2026-12-05 -->
+<!-- Housi · V0.5.1.11 · Build 54 · 2026-12-05 -->
 # Housi
 
 Die Webseite von Housi: Musik und eigene Tools aus der Schweiz. Die Startseite zeigt alle Apps und Plugins, jede App hat eine eigene Seite mit Beschreibung und Download.
