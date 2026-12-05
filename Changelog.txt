@@ -1,5 +1,8 @@
-Housi – Changelog · V0.5.1.9 · Build 52 · 2026-12-05
+Housi – Changelog · V0.5.1.10 · Build 53 · 2026-12-05
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.10 · Build 53 · 05.12.2026 22:45
+- Lyricster: Download-Knopf verlinkt auf die neueste Version auf GitHub (vorher «Noch nicht verfügbar»)
 
 V0.5.1.9 · Build 52 · 05.12.2026 15:20
 - Lyricvideos: neues Video «Scheissegal» (01.12.2026) mit eigenem Vorschaubild
