@@ -1,4 +1,4 @@
-/* Housi · V0.5.1.7 · Build 50 · 2026-12-04 */
+/* Housi · V0.5.1.8 · Build 51 · 2026-12-05 */
 /* Schrift Inter 4.1 (SIL Open Font License, siehe fonts/Inter-LICENSE.txt) */
 @font-face {
   font-family: "Inter";
@@ -394,7 +394,7 @@ h2 { display: inline-block; padding-bottom: 6px; background: var(--rainbow) left
   background: #0d0e12 center / cover no-repeat;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), 0 6px 16px -8px rgba(0, 0, 0, .5);
 }
-.pl-cover .logo { font-size: 44px; padding: .1em .6em; margin: 0; } /* Hypik ragt weit über den Buchstabenrand: mehr Platz für den Verlauf */
+.pl-cover .logo { font-size: 44px; padding: .1em .6em; margin: 0; transform: translateX(-.17em); } /* Hypik ragt weit über den Buchstabenrand: mehr Platz für den Verlauf; schräges H optisch mittig */
 .pl-cover.has .logo { display: none; }
 .player.playing .pl-cover:not(.has) .logo { animation: pl-pulse 1.6s ease-in-out infinite; }
 @keyframes pl-pulse { 50% { transform: scale(1.08); } }

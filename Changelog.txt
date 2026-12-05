@@ -1,5 +1,9 @@
-Housi – Changelog · V0.5.1.7 · Build 50 · 2026-12-04
+Housi – Changelog · V0.5.1.8 · Build 51 · 2026-12-05
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.8 · Build 51 · 05.12.2026 --:--
+- Audioplayer: Proxima Centauri ersetzt durch «PreRelease 1» (neuer Dateiname, damit kein Zwischenspeicher die alte Aufnahme liefert); Originale bleiben lokal in Songs/
+- fix: Housi-H im Bild des Audioplayers optisch mittig (schräge Schrift um 0,17 em nach links)
 
 V0.5.1.7 · Build 50 · 04.12.2026 --:--
 - Socials: Etikett «Öffnet …» auf den 5 Karten entfernt
