@@ -1,4 +1,4 @@
-// Housi · V0.5.1.10 · Build 53 · 2026-12-05
+// Housi · V0.5.1.11 · Build 54 · 2026-12-05
 // Audioplayer der Musikseite: spielt die Songs aus daten/songs.json (Dateien im Ordner musik/).
 // Steuerung: Abspielen/Pause, vorheriger/nächster Song, Spulen, Songliste.
 // Am Handy erscheinen Titel und Knöpfe auch im Sperrbildschirm (Media Session).
