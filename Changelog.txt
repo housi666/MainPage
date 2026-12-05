@@ -1,5 +1,8 @@
-Housi – Changelog · V0.5.1.11 · Build 54 · 2026-12-05
+Housi – Changelog · V0.5.1.12 · Build 55 · 2026-12-05
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.12 · Build 55 · 05.12.2026 23:15
+- Taschtatur: Download-Knopf verlinkt auf die neueste Version auf GitHub (APK, vorher «Noch nicht verfügbar»)
 
 V0.5.1.11 · Build 54 · 05.12.2026 23:05
 - fix: Abstand zwischen Seiteninhalt und Fusszeile auf allen Seiten (die Klasse .wrap hatte den unteren Abstand von main überschrieben)
