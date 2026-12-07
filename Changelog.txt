@@ -1,5 +1,10 @@
-Housi – Changelog · V0.5.1.14 · Build 57 · 2026-12-07
+Housi – Changelog · V0.5.1.15 · Build 58 · 2026-12-07
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.15 · Build 58 · 07.12.2026 06:45
+- Linkvorschau beim Teilen (WhatsApp, Telegram, Instagram usw.): alle Seiten mit Titel, Text und Vorschaubild (Open Graph)
+- Neue Vorschaubilder in bilder/vorschau/: Housi-Logo für allgemeine Seiten, Anzeigebilder für Apps und Kategorien
+- RoadMap: weitere Ideen als optional eingetragen
 
 V0.5.1.14 · Build 57 · 07.12.2026 06:30
 - Audioplayer: Proxima Centauri «Version 2» ersetzt «PreRelease 1» (neuer Dateiname, damit kein Zwischenspeicher die alte Aufnahme liefert)
