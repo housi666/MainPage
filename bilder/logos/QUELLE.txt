@@ -1,4 +1,4 @@
-Housi · Logos · V0.5.1.14 · Build 57 · 2026-12-07
+Housi · Logos · V0.5.1.15 · Build 58 · 2026-12-07
 Quelle: Simple Icons (https://simpleicons.org), Lizenz CC0 1.0.
 Die Marken und Logos gehören den jeweiligen Firmen. Sie werden nur als Link auf Housis Profile verwendet.
 mx3.svg: aus Housis Datei mx3-quelle.svg (Schild und Schrift übernommen, Hintergrund weggelassen). Die Quelldatei bleibt lokal.

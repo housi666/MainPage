@@ -1,4 +1,4 @@
-<!-- Housi · V0.5.1.14 · Build 57 · 2026-12-07 -->
+<!-- Housi · V0.5.1.15 · Build 58 · 2026-12-07 -->
 # Housi
 
 Die Webseite von Housi: Musik und eigene Tools aus der Schweiz. Die Startseite zeigt alle Apps und Plugins, jede App hat eine eigene Seite mit Beschreibung und Download.
@@ -22,6 +22,7 @@ Made by Housi · Coded with Claude
 - `bilder/logos/`: Logos der Plattformen von Simple Icons (CC0), siehe `QUELLE.txt`
 - `bilder/videos/`: Vorschaubilder der Lyricvideos (lokal, damit vor dem Klick nichts von YouTube lädt)
 - `bilder/cover-housi.png`: HG-Logo als Bild im Sperrbildschirm, wenn ein Song kein eigenes Cover hat
+- `bilder/vorschau/`: Linkvorschau beim Teilen (Open Graph, 1200×630 JPG). `housi.jpg` für alle Seiten ohne eigenes Bild; die App-Bilder sind aus den Anzeigebildern zugeschnitten. Neue Seite: die `og:`-Zeilen einer bestehenden Seite kopieren und Titel, Text, Adresse und Bild anpassen
 - `screenshots/`: Bilder der Apps, Dateiname wie die Seite (z. B. `stagemate.png`)
 - `musik/`: MP3-Dateien (und Cover) für den Audioplayer
 - `daten/songs.json`: Songliste des Players. Pro Song `titel` und `datei` (Pflicht), dazu `jahr`, `info`, `cover` (freiwillig). Reihenfolge = Reihenfolge im Player

@@ -1,4 +1,4 @@
-Housi · V0.5.1.14 · Build 57 · 2026-12-07 · Pre-Alpha
+Housi · V0.5.1.15 · Build 58 · 2026-12-07 · Pre-Alpha
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -23,6 +23,16 @@ FAHRPLAN
 EIGENE EINTRÄGE
 - Mittel: Akzentfarben für ScreenSaver und Drummed festlegen
 - Optional: Tipps- und Support-Fenster nach Regelwerk ergänzen
+- Optional: «Neu»-Hinweis auf der Startseite (neuester Song oder neues Video, Klick führt direkt hin)
+- Optional: App-Versionen automatisch von GitHub anzeigen (Versionsnummer und Datum des neuesten Release)
+- Optional: Songtexte im Audioplayer zum Aufklappen
+- Optional: Direktlink zu einem Song (z. B. musik.html#proxima)
+- Optional: Neue Lyricvideos automatisch eintragen (täglicher GitHub-Auftrag prüft den YouTube-Kanal)
+- Optional: Player mit Zufallswiedergabe, Wiederholen und gemerkter Position
+- Optional: Seite für Auftritte und Termine (auch mit T.2.B.)
+- Optional: Pressemappe mit Bio, Fotos und Logos zum Herunterladen
+- Optional: Eigene Fehlerseite (404) im Housi-Stil
+- Optional: Eigene Domain (z. B. housi.ch, Kauf durch Housi)
 
 OFFEN
 F2 Akzentfarben von ScreenSaver und Drummed
@@ -34,6 +44,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-12-07: Linkvorschau beim Teilen (Open Graph, Vorschaubilder in bilder/vorschau/) (Klein)
 - 2026-12-07: Proxima Centauri Version 2 (Klein)
 - 2026-12-05: Plattformen auf der Musikseite klappbar (Klein)
 - 2026-12-05: Taschtatur-Download auf GitHub Releases verlinkt (Klein)

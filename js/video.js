@@ -1,4 +1,4 @@
-// Housi · V0.5.1.14 · Build 57 · 2026-12-07
+// Housi · V0.5.1.15 · Build 58 · 2026-12-07
 // Videoplayer der Musikseite: zeigt die Lyricvideos aus daten/videos.json.
 // Datenschutz: Bis zum Klick auf Abspielen lädt die Seite nichts von YouTube (Vorschaubilder liegen lokal),
 // danach über youtube-nocookie.com.
