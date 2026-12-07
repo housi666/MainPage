@@ -1,4 +1,4 @@
-// Housi · V0.5.1.13 · Build 56 · 2026-12-05
+// Housi · V0.5.1.14 · Build 57 · 2026-12-07
 // Lädt eine Liste (daten/songs.json, daten/videos.json) bei jedem Aufruf frisch vom Server,
 // am Zwischenspeicher von Browser und GitHub Pages vorbei: neue Songs und Videos sind sofort sichtbar,
 // auch wenn die Seite selbst noch aus dem Zwischenspeicher kommt.

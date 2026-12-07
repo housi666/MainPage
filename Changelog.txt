@@ -1,5 +1,8 @@
-Housi – Changelog · V0.5.1.13 · Build 56 · 2026-12-05
+Housi – Changelog · V0.5.1.14 · Build 57 · 2026-12-07
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.14 · Build 57 · 07.12.2026 06:30
+- Audioplayer: Proxima Centauri «Version 2» ersetzt «PreRelease 1» (neuer Dateiname, damit kein Zwischenspeicher die alte Aufnahme liefert)
 
 V0.5.1.13 · Build 56 · 05.12.2026 23:30
 - Musikseite: auch «Plattformen» ist klappbar, Zustand bleibt im Browser gespeichert
