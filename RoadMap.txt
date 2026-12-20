@@ -1,4 +1,4 @@
-Housi · V0.5.1.16 · Build 59 · 2026-12-19 · Pre-Alpha
+Housi · V0.5.1.17 · Build 60 · 2026-12-20 · Pre-Alpha
 
 FAHRPLAN
 [x] Phase 0: Grundgerüst mit Startseite und App-Seiten
@@ -44,6 +44,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2026-12-20: Code aufgeräumt, unbenutzte Regeln entfernt (Klein)
 - 2026-12-19: Proxima Centauri Release (Klein)
 - 2026-12-07: Linkvorschau beim Teilen (Open Graph, Vorschaubilder in bilder/vorschau/) (Klein)
 - 2026-12-07: Proxima Centauri Version 2 (Klein)

@@ -1,5 +1,9 @@
-Housi – Changelog · V0.5.1.16 · Build 59 · 2026-12-19
+Housi – Changelog · V0.5.1.17 · Build 60 · 2026-12-20
 Neueste Version zuerst. Zeiten = Schweizer Zeit.
+
+V0.5.1.17 · Build 60 · 20.12.2026 22:23
+- Aufräumen: CSS ohne tote Angaben (doppelte Regeln, die später überschrieben wurden; unbenutzte Klasse .brand-logo.text; wirkungsloser Innenabstand von main); leere Datei screenshots/.gitkeep entfernt
+- Aussehen unverändert: alle 14 Seiten im hellen und dunklen Modus vorher und nachher verglichen
 
 V0.5.1.16 · Build 59 · 19.12.2026 19:40
 - Audioplayer: Proxima Centauri jetzt als fertiger Release aus der WAV-Datei (volle Qualität wie die anderen Songs), ersetzt «Version 2»
