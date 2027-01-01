@@ -33,6 +33,7 @@ EIGENE EINTRÄGE
 - Optional: Pressemappe mit Bio, Fotos und Logos zum Herunterladen
 - Optional: Eigene Fehlerseite (404) im Housi-Stil
 - Optional: Eigene Domain (z. B. housi.ch, Kauf durch Housi)
+- 01.01.2027: Abklären, ob Unity Vorteile bringen würde
 
 OFFEN
 F2 Akzentfarben von ScreenSaver und Drummed
