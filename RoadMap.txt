@@ -33,7 +33,6 @@ EIGENE EINTRÄGE
 - Optional: Pressemappe mit Bio, Fotos und Logos zum Herunterladen
 - Optional: Eigene Fehlerseite (404) im Housi-Stil
 - Optional: Eigene Domain (z. B. housi.ch, Kauf durch Housi)
-- 01.01.2027: Abklären, ob Unity Vorteile bringen würde
 
 OFFEN
 F2 Akzentfarben von ScreenSaver und Drummed
@@ -45,6 +44,7 @@ ZUKUNFT
 - Bezahlfunktion, noch nicht definiert
 
 ERLEDIGT
+- 2027-01-01: Entscheid Housi: kein Unity für die MainPage. Grund: Unity im Browser lädt langsam, läuft am Handy schlecht und bricht Hintergrund-Player, Linkvorschau und Google-Suche; Nutzen nur bei Spielen oder 3D, dann als eigenes Projekt (Klein)
 - 2026-12-20: Code aufgeräumt, unbenutzte Regeln entfernt (Klein)
 - 2026-12-19: Proxima Centauri Release (Klein)
 - 2026-12-07: Linkvorschau beim Teilen (Open Graph, Vorschaubilder in bilder/vorschau/) (Klein)
